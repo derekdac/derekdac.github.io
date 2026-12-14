@@ -1,0 +1,42 @@
+---
+layout: default
+title: Archive
+description: "Complete chronological archive of all articles written by Derek Christensen."
+permalink: /archive/
+---
+
+<section class="archive-section">
+  <div class="container reading-container">
+    <header class="page-header">
+      <h1>Archive</h1>
+      <p class="page-intro">All {{ site.posts.size }} posts, organized by year and category.</p>
+    </header>
+
+    <div class="archive-categories" aria-label="Browse by category">
+      {% for cat_entry in site.data.categories %}
+        {% assign cat_slug = cat_entry[0] %}
+        {% assign cat_info = cat_entry[1] %}
+        {% assign cat_posts = site.categories[cat_slug] %}
+        <a href="/category/{{ cat_slug }}/" class="archive-cat-chip">
+          <span>{{ cat_info.name }}</span>
+          <span class="archive-date" style="min-width: auto;">({{ cat_posts.size }})</span>
+        </a>
+      {% endfor %}
+    </div>
+
+    {% assign posts_by_year = site.posts | group_by_exp: "post", "post.date | date: '%Y'" %}
+    {% for year_group in posts_by_year %}
+    <div class="archive-year">
+      <h2>{{ year_group.name }}</h2>
+      <ul class="archive-list">
+        {% for post in year_group.items %}
+        <li>
+          <time class="archive-date" datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %-d" }}</time>
+          <a href="{{ post.url }}" class="archive-link">{{ post.title | escape }}</a>
+        </li>
+        {% endfor %}
+      </ul>
+    </div>
+    {% endfor %}
+  </div>
+</section>
