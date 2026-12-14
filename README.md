@@ -5,7 +5,7 @@ Personal website and blog of Derek Christensen, built with [Jekyll](https://jeky
 ## Site Structure
 
 * `_config.yml` — Site metadata, front matter `defaults`, `_books` collection, SCSS settings, `kramdown` (`auto_ids` + Rouge), plugins (`jekyll-paginate`, `jekyll-sitemap`, `jekyll-redirect-from`), and optional zero-cookie analytics tokens (`cloudflare_token` / `goatcounter_code`).
-* `search.json` + `search.html` + `assets/js/search.js` — Native Jekyll JSON search index powering both `/search/` and the global `Cmd/Ctrl + K` search modal.
+* `search.json` + `search.html` + `assets/js/search.js` — Native Jekyll JSON search index powering both the in-place header search dropdown and `/search/`.
 * `_data/` — Structured YAML for `categories.yml`, `navigation.yml`, and `social.yml`.
 * `_sass/` — Modular SCSS partials (`_tokens.scss`, `_base.scss`, `_layout.scss`, `_components.scss`, `_prose.scss`) compiled via `assets/css/style.scss`.
 * `_posts/` — Blog posts (`layout: post` and `author` are set automatically by `_config.yml` defaults).
