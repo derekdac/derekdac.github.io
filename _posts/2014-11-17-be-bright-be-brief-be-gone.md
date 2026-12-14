@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "Be Bright, Be Brief, Be Gone"
 date: 2014-11-17 22:19:41 +0000
 permalink: /be-bright-be-brief-be-gone/

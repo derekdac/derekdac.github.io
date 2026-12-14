@@ -8,13 +8,9 @@
       <div class="footer-links">
         <h2 class="footer-heading">Explore</h2>
         <ul>
-          <li><a href="/">Home</a></li>
-          <li><a href="/category/books/">Books</a></li>
-          <li><a href="/category/corporate/">Corporate</a></li>
-          <li><a href="/category/passalong/">Pass-Along</a></li>
-          <li><a href="/category/braille/">Braille</a></li>
-          <li><a href="/archive/">Full Archive</a></li>
-          <li><a href="/about/">About</a></li>
+          {% for item in site.data.navigation.footer %}
+          <li><a href="{{ item.url }}">{{ item.label }}</a></li>
+          {% endfor %}
         </ul>
       </div>
     </div>
@@ -23,12 +19,12 @@
   <div class="footer-brand">
     <div class="container footer-brand-inner">
       <a href="/" aria-label="Derek Christensen home">
-        <img src="/assets/images/logo-light.png" alt="Derek Christensen" width="365" height="59" loading="lazy">
+        {% include logo.html variant="footer" %}
       </a>
       <div class="footer-social">
-        <a href="https://twitter.com/{{ site.twitter.username }}" target="_blank" rel="noopener noreferrer">X / Twitter</a>
-        <span aria-hidden="true">&middot;</span>
-        <a href="https://github.com/{{ site.github.username }}" target="_blank" rel="noopener noreferrer">GitHub</a>
+        {% for item in site.data.social %}
+          <a href="{{ item.url }}" target="_blank" rel="noopener noreferrer">{{ item.name }}</a>{% unless forloop.last %}<span aria-hidden="true">&middot;</span>{% endunless %}
+        {% endfor %}
       </div>
     </div>
   </div>

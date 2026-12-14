@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "When Quality is the Wrong Choice"
 date: 2010-07-08 10:04:00 +0000
 permalink: /when-quality-is-the-wrong-choice/
@@ -17,8 +16,7 @@ image: /assets/images/posts/2010-07-nupedia11.jpg
 thumb: /assets/images/thumbs/2010-07-nupedia11.jpg
 image_alt: "When Quality is the Wrong Choice"
 ---
-
-<p>Have you heard of Nupedia? Chances are you haven’t.  If you navigate to <a href="http://www.nupedia.com/" rel="noopener noreferrer">nupedia.com</a>, your browser will time out. The site is barren. Yet at one point in time, Nupedia was the bright hope of the future.</p>
+<p>Have you heard of Nupedia? Chances are you haven’t.  If you navigate to <a href="https://en.wikipedia.org/wiki/Nupedia" rel="noopener noreferrer">nupedia.com</a>, your browser will time out. The site is barren. Yet at one point in time, Nupedia was the bright hope of the future.</p>
 <p>Nupedia dreamed of being a free online encyclopedia with high-quality articles rivaling those of Britannica or WorldBook. Backed with money from Bomis.com, Jimmy Wales set out to form a group of academics who could churn out accurate and authoritative content. He hired Larry Sanger, a Ph.D. student in philosophy, and the pair went to work.</p>
 <p>An advisory board consisting of Wales, Sanger, and Ph.D.s in a variety of fields set up a rigorous seven-stage content approval process for Nupedia. The process is as follows:</p>
 <ol>

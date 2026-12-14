@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "Farnam Street re:Think Innovation Conference"
 date: 2016-10-30 19:25:42 +0000
 permalink: /farnam-street-rethink-innovation-conference/
@@ -10,12 +9,11 @@ image: /assets/images/posts/2016-10-img_4272.jpg
 thumb: /assets/images/thumbs/2016-10-img_4272.jpg
 image_alt: "Farnam Street re:Think Innovation Conference"
 ---
-
 <p>Every Sunday, like clockwork, the Farnam Street newsletter arrives in my inbox. Started by Shane Parrish several years ago, the Farnam Street Blog is full of the type of intellectual brainfood I feast on and attempt to bring here to derekchristensen.com. Someone at the conference described that exploring the blog “is like being in a giant fractal.” If you’ve ever found a kindred spirit online, you understand what I found when I stumbled across Farnam Street.</p>
 <p>I live in Boston, and when I saw that Farnam Street was hosting an innovation conference here in my hometown, it seemed too convenient to ignore. Attendance is limited to 40 people, and it had more the feel of a training than a conference. For two days, Oct 20-Oct 21, 2016, we met in the Westin Copley in Boston’s Back Bay neighborhood to network and learn.</p>
 <p>Note taking is one of my superpowers. I write down a lot of information, and I then review or reference it later. One of the other attendees, Bruce Terry, retired CEO of Mayfran International, commented on how much I was writing in my black Moleskine notebook. The notes below that are dashed mean it’s something that came to my mind as I listened. Notes without dashes are things that were said, either by the presenters or by other attendees. Here are my notes. Much of the time was spent in hands-on activities, and I stripped most of those out to leave some unknowns for those of you who choose to attend re:Think Innovation in the future.</p>
 <h2>Curiosity</h2>
-<p>– Re-read <a href="https://smile.amazon.com/Where-Good-Ideas-Come-Innovation/dp/1594485380/ref=sr_1_1?s=books&amp;ie=UTF8&amp;qid=1477854878&amp;sr=1-1&amp;keywords=where+good+ideas+come+from" rel="noopener noreferrer">“Where Good Ideas Come From” by Steven Johnson</a><br/>
+<p>– Re-read <a href="https://www.amazon.com/Where-Good-Ideas-Come-Innovation/dp/1594485380/ref=sr_1_1?s=books&amp;ie=UTF8&amp;qid=1477854878&amp;sr=1-1&amp;keywords=where+good+ideas+come+from" rel="noopener noreferrer">“Where Good Ideas Come From” by Steven Johnson</a><br/>
 Real curiosity includes an element of risk<br/>
 “Professional Deformation” – you can only see the world through your professional identity.<br/>
 Children have no bias, and little fear of risk.<br/>
@@ -40,14 +38,14 @@ Define the problem before jumping into the solution.<br/>
 Engage in second-order thinking.<br/>
 – Producing nothing can sometimes be better than doing.<br/>
 Companies have more problems from trying to do too much than too little.<br/>
-– <a href="https://smile.amazon.com/Essentialism-Disciplined-Pursuit-Greg-McKeown/dp/0804137382/" rel="noopener noreferrer">Essentialism</a><br/>
-– <a href="https://smile.amazon.com/ONE-Thing-Surprisingly-Extraordinary-Results/dp/1885167776/" rel="noopener noreferrer">The One Thing</a><br/>
+– <a href="https://www.amazon.com/Essentialism-Disciplined-Pursuit-Greg-McKeown/dp/0804137382/" rel="noopener noreferrer">Essentialism</a><br/>
+– <a href="https://www.amazon.com/ONE-Thing-Surprisingly-Extraordinary-Results/dp/1885167776/" rel="noopener noreferrer">The One Thing</a><br/>
 Brainstorming requires isolated preparation<br/>
 “The young man knows the rules, but the old man knows the exceptions.”</p>
 <h2>Combinatory Play</h2>
-<p><a href="https://smile.amazon.com/Nudge-Improving-Decisions-Health-Happiness/dp/014311526X/" rel="noopener noreferrer">Nudge</a> – much of what we do is unconscious and hard to catch as it happens. We need to align ourselves to create habits that lead to success.<br/>
+<p><a href="https://www.amazon.com/Nudge-Improving-Decisions-Health-Happiness/dp/014311526X/" rel="noopener noreferrer">Nudge</a> – much of what we do is unconscious and hard to catch as it happens. We need to align ourselves to create habits that lead to success.<br/>
 Ideas are not born in a void.<br/>
-– Same activity mentioned in “<a href="https://smile.amazon.com/Innervation-Redesign-Yourself-Smarter-Future/dp/0738206601/" rel="noopener noreferrer">Innervation</a>“, combining different ideas into one.<br/>
+– Same activity mentioned in “<a href="https://www.amazon.com/Innervation-Redesign-Yourself-Smarter-Future/dp/0738206601/" rel="noopener noreferrer">Innervation</a>“, combining different ideas into one.<br/>
 Constraints can increase creativity through simplification.<br/>
 – What constraints are helpful in some situations that in others are harmful?<br/>
 – Time – having too little time is negative, as is having too much time<br/>
@@ -59,7 +57,7 @@ Strengths-based focus, pairing with someone with complementary skills.<br/>
 When building a team, look for 3 rabbits and 1 tortoise. – Mitch Dornich (attendee)</p>
 <h2>Divergent Destinations</h2>
 <p>Kathleen Eisenhart – Systems Thinking<br/>
-<a href="https://smile.amazon.com/Lateral-Thinking-Creativity-Step/dp/0060903252" rel="noopener noreferrer">Lateral Thinking</a> – De Bono, assign “thinking hats”<br/>
+<a href="https://www.amazon.com/Lateral-Thinking-Creativity-Step/dp/0060903252" rel="noopener noreferrer">Lateral Thinking</a> – De Bono, assign “thinking hats”<br/>
 People respond to rhythm in an organization. This helps you create the narrative.<br/>
 ACTIVITY – you’re the head of creativity and innovation in your organization. What are 5 things you would do?<br/>
 1) Block off certain hours each day where meetings are not allowed at all. Encourage flow and deep thinking.<br/>
@@ -67,9 +65,9 @@ ACTIVITY – you’re the head of creativity and innovation in your organization
 3) Owner mentality – all benefits and process improvements are immediately passed on to them<br/>
 4) Hands-on tinkering, frequently introduce outside ideas/speakers (i.e. Talks at Google)<br/>
 – Apollo 13 sock and air filter innovation<br/>
-– <a href="https://kickbox.adobe.com/" rel="noopener noreferrer">Adobe Kickbox</a><br/>
+– <a href="https://kickbox.org/adobe-kickbox/" rel="noopener noreferrer">Adobe Kickbox</a><br/>
 – <a href="http://www.netmba.com/mgmt/ob/motivation/herzberg/" rel="noopener noreferrer">Herzberg Hygiene factors vs. Motivators</a><br/>
-– <a href="https://smile.amazon.com/Tell-Win-Connect-Persuade-Triumph/dp/0307587959" rel="noopener noreferrer">Tell to Win</a> – Monkey Story</p>
+– <a href="https://www.amazon.com/Tell-Win-Connect-Persuade-Triumph/dp/0307587959" rel="noopener noreferrer">Tell to Win</a> – Monkey Story</p>
 <h2>Concepts that would have fit in nicely today but weren’t mentioned</h2>
 <p>– Exploration vs. optimization (breathe in, breathe out)<br/>
 – Lean, WIP inventory, carrying costs<br/>
@@ -89,7 +87,7 @@ Ask about second-order effects and hypothetical questions.</p>
 <h2>Inversion</h2>
 <p><a href="https://www.quora.com/Is-the-story-about-Max-Plank-and-his-chauffeur-actually-true" rel="noopener noreferrer">Max Planck story re:chauffeur</a><br/>
 How can you look at a situation in a way other than your traditional approach?<br/>
-<a href="http://www.renemagritte.org/images/paintings/empire-of-light.jpg" rel="noopener noreferrer">Magritte – Empire of Light painting</a><br/>
+<a href="https://en.wikipedia.org/wiki/The_Empire_of_Light" rel="noopener noreferrer">Magritte – Empire of Light painting</a><br/>
 What’s the worst possible outcome and how do I avoid that?<br/>
 What is the end state and how did we get there? Similar to pre-mortem.<br/>
 “A crisis is a terrible thing to waste.”<br/>

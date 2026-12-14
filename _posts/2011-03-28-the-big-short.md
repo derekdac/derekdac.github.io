@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "The Big Short"
 date: 2011-03-28 18:11:51 +0000
 permalink: /the-big-short/
@@ -15,8 +14,7 @@ image: /assets/images/posts/2011-03-55070901.jpg
 thumb: /assets/images/thumbs/2011-03-55070901.jpg
 image_alt: "The Big Short"
 ---
-
-<p>Serendipity is much more than a John Cusack movie or a place to get frozen hot chocolate in New York. Serendipity is an accidental fortunate discovery. I recently took a weekend trip to San Francisco and brought two books with me, thinking that I would read both on the flight out and sleep on the redeye back. To my dismay, I finished <a href="http://www.amazon.com/Flow-Psychology-Experience-Mihaly-Csikszentmihalyi/dp/0060920432" rel="noopener noreferrer">Flow by Mihaly Csikszentmihalyi</a> halfway through, then breezed through one of my personal favorites, <a href="/the-paradox-of-choice/">The Paradox of Choice by Barry Schwartz</a>. That left me with nearly two hours to kill and <a href="http://www.rottentomatoes.com/m/indiana_jones_and_the_kingdom_of_the_crystal_skull/" rel="noopener noreferrer">Indiana Jones and the Kingdom of the Crystal Skull</a> playing in the cabin. I vowed that I would buy The Big Short in one of those expensive airport bookstores when I arrived for my return flight.</p>
+<p>Serendipity is much more than a John Cusack movie or a place to get frozen hot chocolate in New York. Serendipity is an accidental fortunate discovery. I recently took a weekend trip to San Francisco and brought two books with me, thinking that I would read both on the flight out and sleep on the redeye back. To my dismay, I finished <a href="https://www.amazon.com/Flow-Psychology-Experience-Mihaly-Csikszentmihalyi/dp/0060920432" rel="noopener noreferrer">Flow by Mihaly Csikszentmihalyi</a> halfway through, then breezed through one of my personal favorites, <a href="/the-paradox-of-choice/">The Paradox of Choice by Barry Schwartz</a>. That left me with nearly two hours to kill and <a href="https://www.rottentomatoes.com/m/indiana_jones_and_the_kingdom_of_the_crystal_skull" rel="noopener noreferrer">Indiana Jones and the Kingdom of the Crystal Skull</a> playing in the cabin. I vowed that I would buy The Big Short in one of those expensive airport bookstores when I arrived for my return flight.</p>
 <p>While wandering down the streets of Palo Alto I came across <a href="http://www.yelp.com/biz/know-knew-books-palo-alto" rel="noopener noreferrer">Know Knew Books</a>, a second-hand bookstore. It didn’t take long for me to find a pristine hardcover copy of The Big Short by Michael Lewis. Serendipity.</p>
 <p>The Big Short tells the story of the few people who foresaw the financial crisis – and positioned themselves to make a lot of money when the system collapsed. In typical Lewis fashion, the book is a riveting mixture of storytelling and teaching. I highly recommend you read it. Enjoy the excerpt.</p>
 <h2>Chapter One: A Secret Original Story</h2>

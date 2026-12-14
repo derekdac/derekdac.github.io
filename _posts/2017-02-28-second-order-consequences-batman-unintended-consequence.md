@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "Second-Order Effects (or: Batman was an Unintended Consequence)"
 date: 2017-02-28 00:35:12 +0000
 permalink: /second-order-consequences-batman-unintended-consequence/

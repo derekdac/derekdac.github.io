@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "The serverless job"
 date: 2021-11-18 17:50:43 +0000
 permalink: /the-serverless-job/

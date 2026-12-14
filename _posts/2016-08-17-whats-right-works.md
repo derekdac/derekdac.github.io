@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "What’s Right is What Works"
 date: 2016-08-17 16:04:30 +0000
 permalink: /whats-right-works/

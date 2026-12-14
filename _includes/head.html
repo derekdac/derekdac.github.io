@@ -46,6 +46,17 @@
   <link rel="canonical" href="{{ canonical_url }}">
   {%- endif %}
 
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('theme');
+        if (saved === 'dark' || saved === 'light') {
+          document.documentElement.setAttribute('data-theme', saved);
+        }
+      } catch (e) {}
+    })();
+  </script>
+
   <link rel="icon" href="/assets/images/favicon.svg?v=2" type="image/svg+xml">
   <link rel="icon" href="/assets/images/favicon-32x32.png?v=2" type="image/png" sizes="32x32">
   <link rel="icon" href="/favicon.ico?v=2" sizes="any">
@@ -53,7 +64,7 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400&family=Open+Sans:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400&family=Open+Sans:wght@400;600;700&family=Raleway:wght@200;300&display=swap">
   <link rel="stylesheet" href="/assets/css/style.css">
 
   <!-- Open Graph -->
@@ -116,5 +127,12 @@
     }
   }
   </script>
+  {%- endif %}
+
+  {%- if site.analytics.cloudflare_token and site.analytics.cloudflare_token != "" %}
+  <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "{{ site.analytics.cloudflare_token }}"}'></script>
+  {%- endif %}
+  {%- if site.analytics.goatcounter_code and site.analytics.goatcounter_code != "" %}
+  <script data-goatcounter="https://{{ site.analytics.goatcounter_code }}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
   {%- endif %}
 </head>

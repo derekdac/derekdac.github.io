@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "Linchpin: Are You Indispensable?"
 date: 2011-07-12 12:52:12 +0000
 permalink: /linchpin-are-you-indispensable/

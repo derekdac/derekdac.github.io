@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "Crate & Barrel"
 date: 2011-07-26 13:36:19 +0000
 permalink: /crate-barrel/

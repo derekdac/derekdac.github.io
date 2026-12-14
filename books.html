@@ -1,0 +1,35 @@
+---
+layout: default
+title: Bookshelf
+description: "Notable books featured and excerpted by Derek Christensen."
+permalink: /books/
+---
+
+<section class="archive-section">
+  <div class="container">
+    <header class="page-header">
+      <p class="page-kicker">Collection</p>
+      <h1>Bookshelf</h1>
+      <p class="page-intro">Notable books I&rsquo;ve read and excerpted on the site. Rather than summaries, each entry links directly to a favorite passage or reflection.</p>
+      <p class="page-subnav"><a href="/category/books/">View all {{ site.categories.books.size }} posts in Books &rarr;</a></p>
+    </header>
+
+    <div class="book-grid">
+      {% assign sorted_books = site.books | sort: "title" %}
+      {% for book in sorted_books %}
+      <article class="book-card">
+        {% if book.book_author %}
+        <p class="book-card-author">{{ book.book_author | escape }}</p>
+        {% endif %}
+        <h2 class="book-card-title">
+          <a href="{{ book.post_url | default: book.url }}">{{ book.title | escape }}</a>
+        </h2>
+        {% if book.description %}
+        <p class="book-card-note">{{ book.description | escape }}</p>
+        {% endif %}
+        <a href="{{ book.post_url | default: book.url }}" class="book-card-link">Read excerpt &rarr;</a>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>

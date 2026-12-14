@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "Ray Bradbury on Feeding Creativity"
 date: 2011-01-24 03:13:13 +0000
 permalink: /ray-bradbury-on-feeding-creativity/

@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "The Failure of the Food Pyramid"
 date: 2011-10-20 23:39:29 +0000
 permalink: /the-failure-of-the-food-pyramid/

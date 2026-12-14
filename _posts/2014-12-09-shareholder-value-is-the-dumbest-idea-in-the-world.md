@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "Shareholder Value is the Dumbest Idea in the World"
 date: 2014-12-09 06:36:21 +0000
 permalink: /shareholder-value-is-the-dumbest-idea-in-the-world/
@@ -11,7 +10,6 @@ image: /assets/images/posts/2014-12-shareholdervalue.jpg
 thumb: /assets/images/thumbs/2014-12-shareholdervalue.jpg
 image_alt: "shareholder value cartoon"
 ---
-
 <blockquote><p>“Shareholder value is the dumbest idea in the world.”<br/>
 – Jack Welch, Financial Times March 13, 2009
 </p></blockquote>
@@ -24,4 +22,4 @@ image_alt: "shareholder value cartoon"
 <blockquote><p>“We believe that our first responsibility is to the doctors, nurses and patients, to mothers and fathers and all others who use our products and services. When we operate according to these principles, the stockholders should realize a fair return.”<br/>
 – Robert Johnson, Chairman of Johnson &amp; Johnson, 1943 J&amp;J Credo
 </p></blockquote>
-<p>I’ve been re-reading all the pages I folded down in <a href="http://www.amazon.com/Obliquity-Goals-Best-Achieved-Indirectly/dp/1594202788/" rel="noopener noreferrer">Obliquity by John Kay</a>. It’s a book that never achieved widespread popularity but is worth reading.</p>
+<p>I’ve been re-reading all the pages I folded down in <a href="https://www.amazon.com/Obliquity-Goals-Best-Achieved-Indirectly/dp/1594202788/" rel="noopener noreferrer">Obliquity by John Kay</a>. It’s a book that never achieved widespread popularity but is worth reading.</p>

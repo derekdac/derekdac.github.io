@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "Life is Not a Checklist of Achievement"
 date: 2011-05-09 18:30:50 +0000
 permalink: /life-is-not-a-checklist-of-achievement/

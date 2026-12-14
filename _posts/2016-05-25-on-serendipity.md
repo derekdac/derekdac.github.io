@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "On Serendipity"
 date: 2016-05-25 13:00:47 +0000
 permalink: /on-serendipity/
@@ -10,10 +9,9 @@ image: /assets/images/posts/2016-05-nasir-ol-molk-mosque-shiraz-iran-persia.jpg
 thumb: /assets/images/thumbs/2016-05-nasir-ol-molk-mosque-shiraz-iran-persia.jpg
 image_alt: "On Serendipity"
 ---
-
 <p>The English word “serendipity” has a fascinating origin, coined by Horace Walpole, a British politician, historian, and author. The first part of this post focuses on the origin, the second on some great insights about serendipity mentioned by Reid Hoffman and Ben Casnocha in the book “The Start-up of You”.</p>
 <blockquote><p>In a letter to his friend Horace Mann he wrote: “This discovery indeed is almost of that kind which I call Serendipity, a very expressive word, which as I have nothing better to tell you, I shall endeavor to explain to you: you will understand it better by the derivation than by the definition. I once read a silly fairy tale, called ‘The Three Princes of Serendip’: <strong>as their highnesses travelled, they were always making discoveries, by accidents and sagacity, of things they were not in quest of</strong>….” Walpole’s memory of the tale (which, as it turns out, was not quite accurate) gave serendipity the meaning it retains to this day.</p>
-<p>-Merriam Webster, <a href="http://www.merriam-webster.com/dictionary/serendipity" rel="noopener noreferrer">Serendipity</a></p></blockquote>
+<p>-Merriam Webster, <a href="https://www.merriam-webster.com:443/dictionary/serendipity" rel="noopener noreferrer">Serendipity</a></p></blockquote>
 <p>Here’s the text of the ancient Persian fairy tale which tells of The Three Princes of Serendip (Sri Lanka), who were sent into the world to gain experience to complement their formal education.</p>
 <blockquote><p>No sooner do the three princes arrive abroad than they trace clues to identify precisely a camel they have never seen. They conclude that the camel is lame, blind in one eye, missing a tooth, carrying a pregnant woman, and bearing honey on one side and butter on the other. When they later encounter the merchant who has lost the camel, they report their observations to him. He accuses them of stealing the camel and takes them to the Emperor Beramo, where he demands punishment.</p>
 <p>Beramo asks how they are able to give such an accurate description of the camel if they have never seen it. It is clear from the princes’ replies that they have used small clues to infer cleverly the nature of the camel.</p>

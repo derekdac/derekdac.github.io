@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "Gallup StrengthsFinder Assessment"
 date: 2016-05-27 13:00:39 +0000
 permalink: /gallup-strengthsfinder-assessment/

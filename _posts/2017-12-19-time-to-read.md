@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "Time to Read"
 date: 2017-12-19 13:01:29 +0000
 permalink: /time-to-read/

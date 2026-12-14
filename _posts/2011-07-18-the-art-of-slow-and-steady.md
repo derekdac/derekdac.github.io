@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "The Art of Slow and Steady"
 date: 2011-07-18 13:28:50 +0000
 permalink: /the-art-of-slow-and-steady/

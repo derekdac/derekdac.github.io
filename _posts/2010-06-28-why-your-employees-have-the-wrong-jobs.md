@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "Why Your Employees Have the Wrong Jobs"
 date: 2010-06-28 15:08:14 +0000
 permalink: /why-your-employees-have-the-wrong-jobs/

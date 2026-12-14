@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "This Product Could Change Your Life"
 date: 2010-06-28 16:18:30 +0000
 permalink: /this-product-could-change-your-life/

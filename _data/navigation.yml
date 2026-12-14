@@ -1,0 +1,33 @@
+header:
+  - label: Home
+    url: /
+  - label: Books
+    url: /category/books/
+  - label: Corporate
+    url: /category/corporate/
+  - label: Pass-Along
+    url: /category/passalong/
+  - label: Braille
+    url: /category/braille/
+  - label: Archive
+    url: /archive/
+  - label: About
+    url: /about/
+
+footer:
+  - label: Home
+    url: /
+  - label: Bookshelf
+    url: /books/
+  - label: Books
+    url: /category/books/
+  - label: Corporate
+    url: /category/corporate/
+  - label: Pass-Along
+    url: /category/passalong/
+  - label: Braille
+    url: /category/braille/
+  - label: Archive
+    url: /archive/
+  - label: About
+    url: /about/

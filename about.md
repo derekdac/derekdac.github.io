@@ -3,6 +3,9 @@ layout: default
 title: About
 description: "About Derek Christensen — avid reader, technologist, and writer sharing ideas, book excerpts, and observations."
 permalink: /about/
+redirect_from:
+  - /contact/
+  - /author/derek/
 image: /assets/images/derek-portrait.jpg
 image_alt: "Portrait of Derek Christensen"
 ---

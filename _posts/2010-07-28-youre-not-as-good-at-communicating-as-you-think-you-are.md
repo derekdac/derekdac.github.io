@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "You’re Not as Good at Communicating as You Think You Are"
 date: 2010-07-28 16:19:38 +0000
 permalink: /youre-not-as-good-at-communicating-as-you-think-you-are/
@@ -14,11 +13,10 @@ image: /assets/images/posts/2010-07-evaluation-predication.jpg
 thumb: /assets/images/thumbs/2010-07-evaluation-predication.jpg
 image_alt: "You’re Not as Good at Communicating as You Think You Are"
 ---
-
 <p>One of the most accurate communication philosophies I’ve ever heard expressed is “I’m in a hurry, tell me slowly.” There’s not enough time in this day and age for hurried communication without context. It takes less time to communicate something clearly the first time than it does to communicate it poorly and rapidly multiple times.</p>
 <p>I once held an entry-level position where my job involved several basic tasks. One day, I received an email from a manager at my company which contained a spreadsheet. He said simply “run the reports”. No clarification was given about frequency, report parameters, the purpose of the reports, etc. For two weeks, we went back and forth – me asking for clarification, him painfully providing as little detail as possible or correcting me when something he hadn’t communicated to me was incorrect. The experience was frustratingly inefficient.</p>
-<p>If he had sat down with me for 30 minutes, explained the purpose and context, and set expectations, the process would have flowed smoothly. I’m reminded of <a href="http://www.championsclub.org.uk/covey/green-and-clean.php" rel="noopener noreferrer">Stephen Covey’s famous “Green and Clean” story</a>.</p>
-<p>The story below will make you re-evaluate your own communication skills. It’s taken from the book <a href="http://www.madetostick.com/" rel="noopener noreferrer">Made to Stick</a> by Dan Heath and Chip Heath.</p>
+<p>If he had sat down with me for 30 minutes, explained the purpose and context, and set expectations, the process would have flowed smoothly. I’m reminded of <a href="https://www.leaneast.com/green-clean" rel="noopener noreferrer">Stephen Covey’s famous “Green and Clean” story</a>.</p>
+<p>The story below will make you re-evaluate your own communication skills. It’s taken from the book <a href="https://heathbrothers.com/books/made-to-stick/" rel="noopener noreferrer">Made to Stick</a> by Dan Heath and Chip Heath.</p>
 <blockquote><p>In 1990, Elizabeth Newton earned a Ph.D. in psychology at Stanford by studying a simple game in which she assigned people to one of two roles: “tappers” or “listeners.” Tappers received a list of twenty-five well-known songs, such as “Happy Birthday to You” and  “The StarSpangled Banner.” Each tapper was asked to pick a song and tap out the rhythm to a listener (by knocking on a table). The listener’s job was to guess the song, based on the rhythm being tapped. (By the way, this experiment is fun to try at home if there’s a good “listener” candidate nearby.)</p>
 <p>The listener’s job in this game is quite difficult. Over the course of Newton’s experiment, 120 songs were tapped out. Listeners guessed only 2.5 percent of the songs: 3 out of 120.</p>
 <p>But here’s what made the result worthy of a dissertation in psychology. Before the listeners guessed the name of the song, Newton asked the tappers to predict the odds that the listeners would guess correctly. They predicted that the odds were 50 percent. The tappers got their message across 1 time in 40, but they thought they were getting their message across 1 time in 2. Why?</p>

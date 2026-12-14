@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "Where Good Ideas Come From"
 date: 2010-09-28 12:00:04 +0000
 permalink: /where-good-ideas-come-from/

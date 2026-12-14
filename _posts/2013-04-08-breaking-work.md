@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "Where did White Out Come From?"
 date: 2013-04-08 12:00:49 +0000
 permalink: /breaking-work/

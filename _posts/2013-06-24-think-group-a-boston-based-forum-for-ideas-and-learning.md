@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "Think Group :: A Boston-based Forum for Ideas and Learning"
 date: 2013-06-24 08:00:52 +0000
 permalink: /think-group-a-boston-based-forum-for-ideas-and-learning/

@@ -12,18 +12,48 @@ twitter:
 github:
   username: derekdac
 
+# Optional privacy-friendly, zero-cookie analytics (fill in either to enable)
+analytics:
+  cloudflare_token: "" # Cloudflare Web Analytics beacon token
+  goatcounter_code: "" # e.g. "derekchristensen" for https://derekchristensen.goatcounter.com
+
 permalink: /:title/
 paginate: 9
 paginate_path: "/page/:num/"
+
+collections:
+  books:
+    output: true
+    permalink: /books/:name/
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+      author: Derek Christensen
+  - scope:
+      path: ""
+      type: books
+    values:
+      layout: book
+
+sass:
+  sass_dir: _sass
+  style: compressed
 
 markdown: kramdown
 kramdown:
   input: GFM
   hard_wrap: false
+  auto_ids: true
+  syntax_highlighter: rouge
 
 plugins:
   - jekyll-paginate
   - jekyll-sitemap
+  - jekyll-redirect-from
 
 exclude:
   - README.md
@@ -31,3 +61,4 @@ exclude:
   - Gemfile.lock
   - vendor
   - .gitignore
+  - .github

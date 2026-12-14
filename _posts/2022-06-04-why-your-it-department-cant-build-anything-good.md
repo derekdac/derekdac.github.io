@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "Why Your IT Department Can’t Build Anything Good"
 date: 2022-06-04 03:22:37 +0000
 permalink: /why-your-it-department-cant-build-anything-good/

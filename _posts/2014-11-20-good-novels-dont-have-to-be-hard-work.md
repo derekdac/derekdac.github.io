@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "Good Novels Don’t Have to Be Hard Work"
 date: 2014-11-20 03:28:17 +0000
 permalink: /good-novels-dont-have-to-be-hard-work/

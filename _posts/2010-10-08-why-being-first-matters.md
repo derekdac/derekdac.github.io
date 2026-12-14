@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "Why Being First Matters"
 date: 2010-10-08 12:00:59 +0000
 permalink: /why-being-first-matters/

@@ -2,28 +2,37 @@
 
 Personal website and blog of Derek Christensen, built with [Jekyll](https://jekyllrb.com/) and hosted on GitHub Pages.
 
+## Site Structure
+
+* `_config.yml` — Site metadata, front matter `defaults`, `_books` collection, SCSS settings, `kramdown` (`auto_ids` + Rouge), plugins (`jekyll-paginate`, `jekyll-sitemap`, `jekyll-redirect-from`), and optional zero-cookie analytics tokens (`cloudflare_token` / `goatcounter_code`).
+* `_data/` — Structured YAML for `categories.yml`, `navigation.yml`, and `social.yml`.
+* `_sass/` — Modular SCSS partials (`_tokens.scss`, `_base.scss`, `_layout.scss`, `_components.scss`, `_prose.scss`) compiled via `assets/css/style.scss`.
+* `_posts/` — Blog posts (`layout: post` and `author` are set automatically by `_config.yml` defaults).
+* `_books/` — Curated Bookshelf collection rendered at `/books/`.
+* `_drafts/` — Work-in-progress posts (ignored in production; previewed with `--drafts`).
+* `.github/workflows/pages.yml` — GitHub Actions workflow that builds with Jekyll 4, verifies internal links on PRs, and deploys to GitHub Pages.
+
 ## Adding a new post
 
-Create a Markdown file in `_posts/` named `YYYY-MM-DD-your-post-slug.md`:
+Copy `_drafts/template-post.md` into `_posts/YYYY-MM-DD-your-slug.md` (or write in `_drafts/` first):
 
 ```yaml
 ---
-layout: post
 title: "Your Post Title"
 date: 2026-12-14 12:00:00 +0000
 categories:
   - books
+tags:
+  - ideas
 description: "Short summary used for previews and SEO."
-image: /assets/images/posts/your-image.jpg
-thumb: /assets/images/thumbs/your-image.jpg
-image_alt: "Descriptive alt text"
 ---
 
-Your post content here.
+Your Markdown content here.
 ```
 
 ## Local preview
 
 ```bash
-jekyll serve
+bundle install
+bundle exec jekyll serve --drafts
 ```

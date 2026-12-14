@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "Lack of Leadership"
 date: 2011-01-25 12:00:19 +0000
 permalink: /lack-of-leadership/

@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "Where Could I Be in 10 Hours?"
 date: 2012-03-07 12:00:37 +0000
 permalink: /where-could-i-be-in-10-hours/

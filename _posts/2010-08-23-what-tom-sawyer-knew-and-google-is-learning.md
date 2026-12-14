@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "What Tom Sawyer Knew and Google Is Learning"
 date: 2010-08-23 16:00:15 +0000
 permalink: /what-tom-sawyer-knew-and-google-is-learning/
@@ -17,7 +16,6 @@ image: /assets/images/posts/2010-08-b514879531cf8962be8173b43caef41btom_sawyers_
 thumb: /assets/images/thumbs/2010-08-b514879531cf8962be8173b43caef41btom_sawyers_fence.jpg.resized800.jpg
 image_alt: "What Tom Sawyer Knew and Google Is Learning"
 ---
-
 <p>Doing work isn’t fun. Getting other people to do work for you is.</p>
 <p>You may recall from your grade school days that Tom Sawyer got stuck with the unfortunate task of painting a fence on a beautiful summer Saturday. It didn’t take him long to try and pass the task to someone else. His first unsuccessful attempt was with Aunt Polly’s servant Jim. He acknowledged to Jim that the job was undesirable and tried to trade for Jim’s job. Jim didn’t take the bait.</p>
 <p>Then the neighborhood boys started arriving to make fun of Tom for being stuck with work while they swam and played. Tom could have sullenly taken the insults, but he decided to try a little reverse psychology instead.</p>
@@ -36,6 +34,6 @@ image_alt: "What Tom Sawyer Knew and Google Is Learning"
 <p>To solve this problem, Google created the <a href="http://images.google.com/imagelabeler/" rel="noopener noreferrer">Google Image Labeler</a>. It’s an ingenious game with simple rules – you and an anonymous partner are both shown the same image. You type in words that describe the image, and when you have both typed in the same word, another image is displayed. Points are awarded for each image correctly matched. Players are motivated to label as many images as possible in the shortest amount of time.</p>
 <p><img alt="What Tom Sawyer Knew and Google Is Learning" decoding="async" loading="lazy" src="/assets/images/posts/2010-08-google-image-labeler31.png"/></p>
 <p>The Image Labeler tool “Tom Sawyers” users into creating image metadata for free. The solution is both elegant and fun.</p>
-<p>Other Tom Sawyer tricks are implemented elsewhere on the web. One of the most prominent examples is <a href="http://www.google.com/recaptcha/learnmore" rel="noopener noreferrer">reCAPTCHA</a> (also a Google company). A CAPTCHA is one of those images at the bottom of web forms which has distorted text and requires you to type the letters in order to prove that you’re not a computer. Instead of creating random sequences of numbers and letters, reCAPTCHA displays words from book pages which have been scanned. Optical Character Recognition (ORC) can decipher some of the text that is scanned, but it is often inaccurate. reCAPTCHA gets around the inaccuracy by comparing the OCR scan to the human-entered text. The result is a more accurate digitization of the text.</p>
+<p>Other Tom Sawyer tricks are implemented elsewhere on the web. One of the most prominent examples is <a href="https://cloud.google.com/security/products/recaptcha" rel="noopener noreferrer">reCAPTCHA</a> (also a Google company). A CAPTCHA is one of those images at the bottom of web forms which has distorted text and requires you to type the letters in order to prove that you’re not a computer. Instead of creating random sequences of numbers and letters, reCAPTCHA displays words from book pages which have been scanned. Optical Character Recognition (ORC) can decipher some of the text that is scanned, but it is often inaccurate. reCAPTCHA gets around the inaccuracy by comparing the OCR scan to the human-entered text. The result is a more accurate digitization of the text.</p>
 <p><img alt="What Tom Sawyer Knew and Google Is Learning" decoding="async" loading="lazy" src="/assets/images/posts/2010-08-recaptcha-security-diagram31.jpg"/></p>
 <p>Success is in the numbers. According to the reCAPTCHA website, 200 million CAPTCHAs are solved every day. Assuming that each CAPTCHA takes 10 seconds to solve, that adds up to over 150,000 hours of free work every single day. Not too shabby.</p>

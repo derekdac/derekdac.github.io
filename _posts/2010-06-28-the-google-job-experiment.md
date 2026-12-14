@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "How To Get Your Dream Job for $6"
 date: 2010-06-28 15:50:52 +0000
 permalink: /the-google-job-experiment/

@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "Why Mentors Matter"
 date: 2011-03-08 14:56:23 +0000
 permalink: /why-mentors-matter/

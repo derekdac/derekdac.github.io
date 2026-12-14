@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "Gartner Hype Cycle"
 date: 2013-04-22 12:00:54 +0000
 permalink: /gartner-hype-cycle/

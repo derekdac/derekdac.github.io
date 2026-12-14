@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "4 iPhone Productivity Apps You Should Be Using"
 date: 2011-01-20 03:21:01 +0000
 permalink: /4-iphone-productivity-apps-you-should-be-using/

@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "The Edge of Chaos"
 date: 2011-11-02 12:00:23 +0000
 permalink: /the-edge-of-chaos/

@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "How to Answer Any Question"
 date: 2012-11-14 12:00:13 +0000
 permalink: /how-to-answer-any-question/

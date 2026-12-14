@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "How I Got a Job in Innovation"
 date: 2019-03-21 20:42:04 +0000
 permalink: /how-i-got-a-job-in-innovation/

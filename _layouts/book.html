@@ -1,0 +1,22 @@
+---
+layout: default
+---
+<article class="page-single">
+  <div class="container reading-container">
+    <header class="page-header">
+      <p class="page-kicker">Bookshelf</p>
+      <h1>{{ page.title | escape }}</h1>
+      {% if page.book_author %}
+      <p class="page-intro">by {{ page.book_author | escape }}</p>
+      {% endif %}
+    </header>
+
+    <div class="prose">
+      {{ content }}
+      {% if page.post_url %}
+      <p><a href="{{ page.post_url }}" class="btn-primary">Read the excerpt post &rarr;</a></p>
+      {% endif %}
+      <p><a href="/books/">&larr; Back to Bookshelf</a></p>
+    </div>
+  </div>
+</article>

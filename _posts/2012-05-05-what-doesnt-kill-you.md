@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "What Doesn’t Kill You"
 date: 2012-05-05 14:01:39 +0000
 permalink: /what-doesnt-kill-you/

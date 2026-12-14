@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "Mental Inventory Turnover"
 date: 2013-11-11 22:47:49 +0000
 permalink: /mental-inventory-turnover/

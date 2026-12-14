@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "The Black Swan: The Impact of the Highly Improbable"
 date: 2010-10-14 19:34:47 +0000
 permalink: /the-black-swan/

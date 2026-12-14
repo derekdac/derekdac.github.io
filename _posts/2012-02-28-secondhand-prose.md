@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "Secondhand Prose"
 date: 2012-02-28 12:00:26 +0000
 permalink: /secondhand-prose/

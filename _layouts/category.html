@@ -14,6 +14,9 @@ layout: default
       <p class="page-intro">{{ cat_info.description }}</p>
       {% endif %}
       <p class="page-count">{{ cat_posts.size }} posts</p>
+      {% if cat_slug == "books" %}
+      <p class="page-subnav"><a href="/books/">Browse curated Bookshelf collection &rarr;</a></p>
+      {% endif %}
     </header>
 
     <div class="post-grid">

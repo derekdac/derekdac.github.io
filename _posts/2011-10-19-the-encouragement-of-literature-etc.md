@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "The Encouragement of Literature, Etc"
 date: 2011-10-19 22:12:43 +0000
 permalink: /the-encouragement-of-literature-etc/

@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "The $8.9 Billion Crowsourcing Experiment"
 date: 2010-07-09 12:00:25 +0000
 permalink: /the-8-9-billion-crowsourcing-experiment/
@@ -17,7 +16,6 @@ image: /assets/images/posts/2010-07-wikinomics1.jpg
 thumb: /assets/images/thumbs/2010-07-wikinomics1.jpg
 image_alt: "The $8.9 Billion Crowsourcing Experiment"
 ---
-
 <p>The following is an excerpt from Chapter 1 of Wikinomics, by Don Tapscott and Anthony D Williams. The book is packed full of useful Web 2.0 knowledge, most of which is still relevant 3 years after its publication. My only gripe is that it should have been 80 pages shorter.</p>
 <p>This story is a phenomenal example of what crowdsourcing can accomplish.</p>
 <blockquote><p>It was late in the afternoon, on a typically harsh Canadian winter day, as Rob McEwen, the CEO of Goldcorp Inc., stood at the head of the boardroom table confronting a room full of senior geologists. The news he was about to deliver was not good. In fact it was disastrous, and McEwen was having a hard time shielding his frustration.</p>
@@ -34,4 +32,4 @@ image_alt: "The $8.9 Billion Crowsourcing Experiment"
 <p>Today Goldcorp is reaping the fruits of its open source approach to exploration. Not only did the contest yield copious quantities of gold, it catapulted his under-performing $ 100 million company into a $9 billion juggernaut while transforming a backward mining site in Northern Ontario into one of the most innovative and profitable properties in the industry. Needless to say McEwen is one happy camper. As are his shareholders. One hundred dollars invested in the company in 1993 is worth over $3,000 today.</p>
 <p>Perhaps the most lasting legacy of the Goldcorp Challenge is the validation of an ingenious approach to exploration in what remains a conservative and highly secretive industry. Rob McEwen bucked an industry trend by sharing the company’s proprietary data and simultaneously transformed 2 lumbering exploration process into a modem distributed gold discovery engine that harnessed some of the most talented minds in the field.</p>
 <p>McEwen saw things differently. He realized that the uniquely qualified minds to make new discoveries were probably outside the boundaries of his organization, and by sharing some intellectual property he could harness the power of collective genius and capability. In doing so he stumbled successfully into the future of innovation, business, and how wealth and just about everything else will be created. Welcome to the new world of wikinomics where collaboration on a mass scale is set to change every institution in society.</p></blockquote>
-<p>Read more at <a href="http://books.google.com/books?id=DVomiOeBg_YC&amp;printsec=frontcover&amp;dq=wikinomics&amp;hl=en&amp;ei=Mh42TOzEDsT_lgfB27DVBw&amp;sa=X&amp;oi=book_result&amp;ct=result&amp;resnum=1&amp;ved=0CCUQ6AEwAA#v=onepage&amp;q&amp;f=false" rel="noopener noreferrer">Google Books</a>.</p>
+<p>Read more at <a href="https://books.google.com/books?id=DVomiOeBg_YC&amp;printsec=frontcover&amp;dq=wikinomics&amp;hl=en&amp;ei=Mh42TOzEDsT_lgfB27DVBw&amp;sa=X&amp;oi=book_result&amp;ct=result" rel="noopener noreferrer">Google Books</a>.</p>

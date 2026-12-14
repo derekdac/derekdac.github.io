@@ -1,0 +1,340 @@
+// ==========================================================================
+// Navigation, Header Wordmark, Reading Progress & Footer
+// ==========================================================================
+
+.site-nav-bar {
+  background: var(--color-nav-bg);
+  color: var(--color-nav-text);
+  font-family: var(--font-sans);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.nav-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 52px;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.nav-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: var(--color-nav-text);
+  font-family: var(--font-sans);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 0.4rem 0.7rem;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.nav-links {
+  display: none;
+  list-style: none;
+  margin: 0;
+  padding: 0.5rem 0 0.85rem;
+  width: 100%;
+  order: 3;
+  flex-direction: column;
+  gap: 0.25rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.nav-links.is-open {
+  display: flex;
+}
+
+.nav-links a {
+  display: block;
+  padding: 0.5rem 0.25rem;
+  color: var(--color-nav-muted);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: #ffffff;
+}
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  margin-left: auto;
+}
+
+.nav-social {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.nav-social a,
+.theme-toggle {
+  color: var(--color-nav-muted);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.3rem;
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.nav-social a:hover,
+.theme-toggle:hover {
+  color: #ffffff;
+}
+
+.theme-toggle .icon-sun {
+  display: none;
+}
+
+:root[data-theme="dark"] .theme-toggle .icon-sun {
+  display: block;
+}
+
+:root[data-theme="dark"] .theme-toggle .icon-moon {
+  display: none;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .theme-toggle .icon-sun {
+    display: block;
+  }
+
+  :root:not([data-theme="light"]) .theme-toggle .icon-moon {
+    display: none;
+  }
+}
+
+@media (min-width: 768px) {
+  .nav-toggle {
+    display: none;
+  }
+
+  .nav-inner {
+    flex-wrap: nowrap;
+  }
+
+  .nav-links {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    width: auto;
+    order: 1;
+    padding: 0;
+    border-top: 0;
+    gap: 1.5rem;
+  }
+
+  .nav-links a {
+    padding: 0.85rem 0;
+    border-bottom: 2px solid transparent;
+  }
+
+  .nav-links a.active {
+    border-bottom-color: var(--color-nav-accent);
+  }
+
+  .nav-actions {
+    order: 2;
+  }
+}
+
+// Thin reading progress bar pinned below sticky nav on single posts
+.reading-progress {
+  position: fixed;
+  top: 52px;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background: transparent;
+  z-index: 99;
+  pointer-events: none;
+}
+
+.reading-progress-bar {
+  height: 100%;
+  width: 0%;
+  background: var(--color-accent);
+  transition: width 0.08s linear;
+}
+
+// Site Header & Crisp Vector SVG Wordmark
+.site-header {
+  padding: 2.5rem 0 2rem;
+  border-bottom: 1px solid var(--color-border);
+  text-align: center;
+}
+
+.site-logo {
+  margin: 0;
+  display: block;
+}
+
+.site-logo a {
+  display: block;
+  width: min(526px, 100%);
+  margin-inline: auto;
+  color: var(--color-ink);
+}
+
+.site-logo a:hover {
+  color: var(--color-ink);
+  opacity: 0.85;
+}
+
+.brand-wordmark {
+  display: block;
+  margin-inline: auto;
+  width: 100%;
+  height: auto;
+}
+
+.brand-wordmark--footer {
+  width: min(365px, 80vw);
+  color: #ffffff;
+}
+
+.site-tagline {
+  margin: 0.65rem 0 0;
+  font-family: var(--font-sans);
+  font-size: 0.8125rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-ink-muted);
+}
+
+// Footer
+.site-footer {
+  border-top: 1px solid var(--color-border);
+}
+
+.footer-about {
+  background: var(--color-surface);
+  padding: 2.75rem 0;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+}
+
+@media (min-width: 768px) {
+  .footer-grid {
+    grid-template-columns: 2fr 1fr;
+    gap: 3rem;
+  }
+}
+
+.footer-heading {
+  font-family: var(--font-sans);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-ink);
+  margin: 0 0 0.85rem;
+}
+
+.footer-bio p {
+  margin: 0;
+  font-size: 1.08rem;
+  color: var(--color-ink-muted);
+  max-width: 56ch;
+}
+
+.footer-links ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.4rem 1.25rem;
+  font-family: var(--font-sans);
+  font-size: 0.875rem;
+}
+
+.footer-links a {
+  color: var(--color-ink-muted);
+}
+
+.footer-links a:hover {
+  color: var(--color-accent);
+}
+
+.footer-brand {
+  background: var(--color-nav-surface);
+  padding: 2rem 0;
+  text-align: center;
+}
+
+.footer-brand-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.9rem;
+}
+
+.footer-social {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-family: var(--font-sans);
+  font-size: 0.82rem;
+  color: var(--color-nav-muted);
+}
+
+.footer-social a {
+  color: var(--color-nav-text);
+  font-weight: 600;
+}
+
+.footer-social a:hover {
+  color: var(--color-nav-accent);
+}
+
+.footer-bottom {
+  background: var(--color-nav-bg);
+  color: var(--color-nav-muted);
+  padding: 1rem 0;
+  font-family: var(--font-sans);
+  font-size: 0.8rem;
+}
+
+.footer-bottom-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.footer-bottom p {
+  margin: 0;
+}
+
+.back-to-top {
+  color: var(--color-nav-muted);
+  font-weight: 600;
+}
+
+.back-to-top:hover {
+  color: #ffffff;
+}
