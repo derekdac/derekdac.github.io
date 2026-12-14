@@ -222,20 +222,25 @@ a:focus-visible {
    ========================================================================== */
 
 .site-header {
-  padding: 2.25rem 0 1.75rem;
+  padding: 2.5rem 0 2rem;
   border-bottom: 1px solid var(--color-border);
   text-align: center;
 }
 
 .site-logo {
   margin: 0;
+  display: block;
+}
+
+.site-logo a {
   display: inline-block;
+  max-width: 100%;
 }
 
 .site-logo img {
   margin-inline: auto;
-  max-height: 46px;
-  width: auto;
+  width: min(526px, 100%);
+  height: auto;
 }
 
 .site-tagline {
@@ -1054,8 +1059,9 @@ a:focus-visible {
 }
 
 .footer-brand img {
-  max-height: 30px;
-  width: auto;
+  width: min(365px, 80vw);
+  max-width: 100%;
+  height: auto;
 }
 
 .footer-social {
