@@ -17,6 +17,11 @@ analytics:
   cloudflare_token: "" # Cloudflare Web Analytics beacon token
   goatcounter_code: "" # e.g. "derekchristensen" for https://derekchristensen.goatcounter.com
 
+# Static contact form endpoint for /contact/ (fill in either Formspree or Web3Forms)
+contact:
+  formspree_id: ""  # e.g. "xabcd123" from https://formspree.io
+  web3forms_key: "" # e.g. access key from https://web3forms.com
+
 permalink: /:title/
 paginate: 9
 paginate_path: "/page/:num/"

@@ -1,0 +1,20 @@
+---
+layout: null
+permalink: /search.json
+sitemap: false
+---
+[
+{%- for post in site.posts -%}
+  {
+    "title": {{ post.title | jsonify }},
+    "url": {{ post.url | jsonify }},
+    "date": {{ post.date | date: "%B %-d, %Y" | jsonify }},
+    "year": {{ post.date | date: "%Y" | jsonify }},
+    "categories": {{ post.categories | jsonify }},
+    "category_names": [{%- for cat in post.categories -%}{%- assign ci = site.data.categories[cat] -%}{{ ci.name | default: cat | jsonify }}{%- unless forloop.last -%},{%- endunless -%}{%- endfor -%}],
+    "tags": {{ post.tags | jsonify }},
+    "description": {{ post.description | default: "" | jsonify }},
+    "content": {{ post.content | strip_html | normalize_whitespace | truncate: 1500 | jsonify }}
+  }{%- unless forloop.last -%},{%- endunless -%}
+{%- endfor -%}
+]
