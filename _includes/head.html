@@ -1,0 +1,118 @@
+{%- assign is_home = false -%}
+{%- if page.url == "/" or page.url == "/index.html" -%}
+  {%- assign is_home = true -%}
+{%- endif -%}
+
+{%- if paginator and paginator.page > 1 -%}
+  {%- assign seo_title = "Page " | append: paginator.page | append: " — " | append: site.title -%}
+{%- elsif is_home or page.title == site.title -%}
+  {%- assign seo_title = site.title | append: " — " | append: site.tagline -%}
+{%- elsif page.title -%}
+  {%- assign seo_title = page.title | append: " — " | append: site.title -%}
+{%- else -%}
+  {%- assign seo_title = site.title -%}
+{%- endif -%}
+
+{%- if page.description and page.description != "" -%}
+  {%- assign seo_description = page.description | strip_html | strip_newlines | normalize_whitespace -%}
+{%- elsif page.excerpt -%}
+  {%- assign seo_description = page.excerpt | strip_html | strip_newlines | normalize_whitespace | truncate: 160 -%}
+{%- else -%}
+  {%- assign seo_description = site.description -%}
+{%- endif -%}
+
+{%- assign clean_url = page.url | replace: "index.html", "" -%}
+{%- assign canonical_url = site.url | append: clean_url -%}
+
+{%- if page.image and page.image != "" -%}
+  {%- assign og_image_path = page.image -%}
+{%- else -%}
+  {%- assign og_image_path = "/assets/images/og-default.jpg" -%}
+{%- endif -%}
+{%- if og_image_path contains "://" -%}
+  {%- assign og_image = og_image_path -%}
+{%- else -%}
+  {%- assign og_image = site.url | append: og_image_path -%}
+{%- endif -%}
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ seo_title | escape }}</title>
+  <meta name="description" content="{{ seo_description | escape }}">
+  {%- if page.noindex %}
+  <meta name="robots" content="noindex, follow">
+  {%- else %}
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="{{ canonical_url }}">
+  {%- endif %}
+
+  <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400&family=Open+Sans:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="/assets/css/style.css">
+
+  <!-- Open Graph -->
+  <meta property="og:site_name" content="{{ site.title | escape }}">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:type" content="{% if page.layout == 'post' %}article{% else %}website{% endif %}">
+  <meta property="og:title" content="{{ page.title | default: site.title | escape }}">
+  <meta property="og:description" content="{{ seo_description | escape }}">
+  <meta property="og:url" content="{{ canonical_url }}">
+  <meta property="og:image" content="{{ og_image }}">
+  <meta property="og:image:alt" content="{{ page.image_alt | default: page.title | default: site.title | escape }}">
+  {%- if page.layout == 'post' and page.date %}
+  <meta property="article:published_time" content="{{ page.date | date_to_xmlschema }}">
+  <meta property="article:author" content="{{ site.author | escape }}">
+  {%- endif %}
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@{{ site.twitter.username }}">
+  <meta name="twitter:title" content="{{ page.title | default: site.title | escape }}">
+  <meta name="twitter:description" content="{{ seo_description | escape }}">
+  <meta name="twitter:image" content="{{ og_image }}">
+
+  <!-- Structured Data (JSON-LD) -->
+  {%- if page.layout == 'post' %}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": {{ page.title | jsonify }},
+    "description": {{ seo_description | jsonify }},
+    "image": {{ og_image | jsonify }},
+    "datePublished": {{ page.date | date_to_xmlschema | jsonify }},
+    "author": {
+      "@type": "Person",
+      "name": {{ site.author | jsonify }},
+      "url": {{ site.url | append: "/about/" | jsonify }}
+    },
+    "publisher": {
+      "@type": "Person",
+      "name": {{ site.author | jsonify }}
+    },
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": {{ canonical_url | jsonify }}
+    }
+  }
+  </script>
+  {%- elsif is_home %}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": {{ site.title | jsonify }},
+    "description": {{ site.description | jsonify }},
+    "url": {{ site.url | append: "/" | jsonify }},
+    "author": {
+      "@type": "Person",
+      "name": {{ site.author | jsonify }}
+    }
+  }
+  </script>
+  {%- endif %}
+</head>

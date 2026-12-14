@@ -1,0 +1,40 @@
+{%- assign post = include.post -%}
+<article class="post-card">
+  <a href="{{ post.url }}" class="post-card-media" tabindex="-1" aria-hidden="true">
+    {% if post.thumb %}
+      <img src="{{ post.thumb }}" alt="" width="600" height="400" loading="lazy" decoding="async">
+    {% elsif post.image %}
+      <img src="{{ post.image }}" alt="" width="600" height="400" loading="lazy" decoding="async">
+    {% else %}
+      <div class="post-card-placeholder">
+        <span>{{ post.title | slice: 0, 1 | upcase }}</span>
+      </div>
+    {% endif %}
+  </a>
+
+  <div class="post-card-body">
+    {% if post.categories.size > 0 %}
+    <div class="post-card-cats">
+      {% for cat in post.categories %}
+        {% assign cat_info = site.data.categories[cat] %}
+        <a href="/category/{{ cat }}/" class="cat-link">{{ cat_info.name | default: cat }}</a>{% unless forloop.last %}<span class="cat-sep" aria-hidden="true"> &middot; </span>{% endunless %}
+      {% endfor %}
+    </div>
+    {% endif %}
+
+    <h3 class="post-card-title">
+      <a href="{{ post.url }}">{{ post.title | escape }}</a>
+    </h3>
+
+    {% unless include.compact %}
+      {% assign card_desc = post.description | default: post.excerpt | strip_html | normalize_whitespace | truncate: 135 %}
+      {% if card_desc and card_desc != "" %}
+      <p class="post-card-excerpt">{{ card_desc | escape }}</p>
+      {% endif %}
+    {% endunless %}
+
+    <time class="post-card-date" datetime="{{ post.date | date_to_xmlschema }}">
+      {{ post.date | date: "%B %-d, %Y" }}
+    </time>
+  </div>
+</article>

@@ -1,3 +1,33 @@
 title: Derek Christensen
+tagline: Ideas, books, and observations
+description: "Ideas, books, and observations by Derek Christensen."
 author: Derek Christensen
-permalink: pretty
+url: "https://derekchristensen.com"
+baseurl: ""
+lang: en-US
+
+twitter:
+  username: derekdac
+
+github:
+  username: derekdac
+
+permalink: /:title/
+paginate: 9
+paginate_path: "/page/:num/"
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+
+plugins:
+  - jekyll-paginate
+  - jekyll-sitemap
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - .gitignore

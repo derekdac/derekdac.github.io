@@ -1,0 +1,42 @@
+<footer class="site-footer">
+  <div class="footer-about">
+    <div class="container footer-grid">
+      <div class="footer-bio">
+        <h2 class="footer-heading">About Me</h2>
+        <p>My life revolves around moving forward, learning new things, and progressing. I've got a high level of technological curiosity and I love to tinker. My best days are the ones where I feel incredibly productive. I'm passionate about ideas and read, on average, a book each week.</p>
+      </div>
+      <div class="footer-links">
+        <h2 class="footer-heading">Explore</h2>
+        <ul>
+          <li><a href="/">Home</a></li>
+          <li><a href="/category/books/">Books</a></li>
+          <li><a href="/category/corporate/">Corporate</a></li>
+          <li><a href="/category/passalong/">Pass-Along</a></li>
+          <li><a href="/category/braille/">Braille</a></li>
+          <li><a href="/archive/">Full Archive</a></li>
+          <li><a href="/about/">About</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-brand">
+    <div class="container footer-brand-inner">
+      <a href="/" aria-label="Derek Christensen home">
+        <img src="/assets/images/logo-light.png" alt="Derek Christensen" width="182" height="30" loading="lazy">
+      </a>
+      <div class="footer-social">
+        <a href="https://twitter.com/{{ site.twitter.username }}" target="_blank" rel="noopener noreferrer">X / Twitter</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="https://github.com/{{ site.github.username }}" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <div class="container footer-bottom-inner">
+      <p>&copy; {{ 'now' | date: '%Y' }} {{ site.author }}</p>
+      <a href="#top" class="back-to-top">Back to top &uarr;</a>
+    </div>
+  </div>
+</footer>

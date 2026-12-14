@@ -1,0 +1,12 @@
+books:
+  name: Books
+  description: Excerpts and ideas from business and non-fiction books worth reading.
+corporate:
+  name: Corporate
+  description: Observations on strategy, leadership, innovation, and organizational life.
+passalong:
+  name: Pass-Along
+  description: Interesting articles, talks, tools, and mental models worth sharing.
+braille:
+  name: Braille
+  description: Short observations, essays, and reflections on everyday life and thinking.

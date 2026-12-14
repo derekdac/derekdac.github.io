@@ -1,0 +1,25 @@
+---
+layout: default
+---
+{%- assign cat_slug = page.category_slug -%}
+{%- assign cat_info = site.data.categories[cat_slug] -%}
+{%- assign cat_posts = site.categories[cat_slug] -%}
+
+<section class="archive-section">
+  <div class="container">
+    <header class="page-header">
+      <p class="page-kicker">Category</p>
+      <h1>{{ cat_info.name | default: page.title | escape }}</h1>
+      {% if cat_info.description %}
+      <p class="page-intro">{{ cat_info.description }}</p>
+      {% endif %}
+      <p class="page-count">{{ cat_posts.size }} posts</p>
+    </header>
+
+    <div class="post-grid">
+      {% for post in cat_posts %}
+        {% include post-card.html post=post %}
+      {% endfor %}
+    </div>
+  </div>
+</section>
