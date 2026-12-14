@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "Heads I Win, Tails You Lose: Avoiding Impossible Trade-offs"
 date: 2019-01-17 16:44:18 +0000
 permalink: /heads-i-win-tails-you-lose-avoiding-impossible-trade-offs/

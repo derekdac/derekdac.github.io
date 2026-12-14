@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "Collaborative Consumption"
 date: 2022-06-11 03:04:00 +0000
 permalink: /collaborative-consumption/

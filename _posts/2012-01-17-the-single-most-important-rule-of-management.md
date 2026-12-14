@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "The Single Most Important Rule of Management"
 date: 2012-01-17 14:54:09 +0000
 permalink: /the-single-most-important-rule-of-management/

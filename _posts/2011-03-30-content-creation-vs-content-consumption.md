@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "Content Creation vs Content Consumption"
 date: 2011-03-30 02:12:18 +0000
 permalink: /content-creation-vs-content-consumption/

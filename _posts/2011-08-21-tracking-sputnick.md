@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "Tracking Sputnick"
 date: 2011-08-21 19:55:44 +0000
 permalink: /tracking-sputnick/
@@ -11,8 +10,7 @@ image: /assets/images/posts/2011-08-sputnik_1_-_satelite_-_urss_-_terra_-_planet
 thumb: /assets/images/thumbs/2011-08-sputnik_1_-_satelite_-_urss_-_terra_-_planeta_-_guerra_-_espacial_-_orbita_-_credito_eduard_harkonen-shutterstok.jpg
 image_alt: "Tracking Sputnik"
 ---
-
-<p>Brilliant excerpt from Steven Johnson’s book “<a href="http://www.amazon.com/Where-Good-Ideas-Come-Innovation/dp/1594487715/" rel="noopener noreferrer">Where Good Ideas Come From</a>“.</p>
+<p>Brilliant excerpt from Steven Johnson’s book “<a href="https://www.amazon.com/Where-Good-Ideas-Come-Innovation/dp/1594487715/" rel="noopener noreferrer">Where Good Ideas Come From</a>“.</p>
 <blockquote><p>
 The cafeteria at the Johns Hopkins University Applied Physics Laboratory in Laurel, Maryland, had long been a site of productive shoptalk between the physicists, technicians, mathematicians, and proto-hackers who worked there. But the Monday lunchtime chatter on October 7, 1957, was unusually heated, thanks to the weekend headlines announcing the Soviet launch of Sputnik 1, the first man-made earth-orbiting satellite. Two young physicists, William Guier and George Weiffenbach, found themselves in a spirited discussion about the microwave signals that would likely be emanating from Sputnik. After canvassing some of their colleagues, it appeared that no one had bothered to come in over the weekend to see if Sputnik ’s signals could be picked up by the APL’s equipment. Weiffenbach, as it turned out, was in the middle of a Ph.D. on microwave spectroscopy and had a 20 MHz receiver sitting in his office.</p>
 <p>Guier and Weiffenbach spent the afternoon hunched over the receiver, listening for Sputnik’s audio fingerprint. To combat the doubters, who would inevitably question whether the whole launch was an elaborate hoax, a product of communist propaganda, the Soviets had engineered Sputnik so that it would transmit an unusually accessible signal: an unbroken tone broadcast within 1 kHz of 20 MHz. By the end of the afternoon, Weiffenbach and Guier had a clear lock on it. The sound itself was a staccato pulse of electronic bleeps, but the context transformed it into the most marvelous music the two men had ever heard. It seemed unbelievable: sitting in a room in suburban Maryland, listening to man-made signals coming from space. Word began to spread through the APL that the young physicists had captured Sputnik’s signal, and a steady stream of visitors appeared at Weiffenbach’s door to eavesdrop on the satellite’s warble.</p>

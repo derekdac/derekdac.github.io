@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "The 20 Best Nonfiction Books About Ideas"
 date: 2012-03-02 12:40:18 +0000
 permalink: /the_20_best_nonfiction_books_about_ideas/

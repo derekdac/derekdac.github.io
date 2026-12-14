@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "5 Truths that Hindsight Made Clear"
 date: 2011-01-24 12:00:10 +0000
 permalink: /5-truths-that-hindsight-made-clear/

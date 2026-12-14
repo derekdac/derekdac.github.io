@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "Today is My Wandering Day"
 date: 2016-08-02 16:46:41 +0000
 permalink: /today-wandering-day/

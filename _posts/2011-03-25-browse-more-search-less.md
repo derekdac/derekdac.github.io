@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "Browse more. Search less."
 date: 2011-03-25 02:06:18 +0000
 permalink: /browse-more-search-less/

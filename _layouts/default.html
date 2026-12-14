@@ -14,14 +14,70 @@
 
   <script>
     (function () {
+      // Mobile nav toggle
       var btn = document.querySelector('.nav-toggle');
       var menu = document.getElementById('primary-menu');
-      if (!btn || !menu) return;
-      btn.addEventListener('click', function () {
-        var open = btn.getAttribute('aria-expanded') === 'true';
-        btn.setAttribute('aria-expanded', String(!open));
-        menu.classList.toggle('is-open', !open);
-      });
+      if (btn && menu) {
+        btn.addEventListener('click', function () {
+          var open = btn.getAttribute('aria-expanded') === 'true';
+          btn.setAttribute('aria-expanded', String(!open));
+          menu.classList.toggle('is-open', !open);
+        });
+      }
+
+      // Dark/Light theme toggle
+      var themeBtn = document.getElementById('theme-toggle');
+      if (themeBtn) {
+        themeBtn.addEventListener('click', function () {
+          var root = document.documentElement;
+          var cur = root.getAttribute('data-theme');
+          if (!cur) {
+            cur = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+          }
+          var next = cur === 'dark' ? 'light' : 'dark';
+          root.setAttribute('data-theme', next);
+          try { localStorage.setItem('theme', next); } catch (e) {}
+        });
+      }
+
+      // Reading progress bar on single posts
+      var progressBar = document.getElementById('reading-progress-bar');
+      var article = document.querySelector('.post-content');
+      if (progressBar && article) {
+        var updateProgress = function () {
+          var rect = article.getBoundingClientRect();
+          var start = window.scrollY + rect.top - 100;
+          var total = Math.max(1, article.offsetHeight - window.innerHeight * 0.65);
+          var pct = Math.min(100, Math.max(0, ((window.scrollY - start) / total) * 100));
+          progressBar.style.width = pct.toFixed(1) + '%';
+        };
+        window.addEventListener('scroll', updateProgress, { passive: true });
+        window.addEventListener('resize', updateProgress, { passive: true });
+        updateProgress();
+      }
+
+      // Clickable # heading anchor links inside posts
+      if (article) {
+        var headings = article.querySelectorAll('h2, h3');
+        headings.forEach(function (h) {
+          if (!h.id) {
+            var slug = (h.textContent || '')
+              .toLowerCase()
+              .replace(/[^a-z0-9\s-]/g, '')
+              .trim()
+              .replace(/\s+/g, '-');
+            if (slug) h.id = slug;
+          }
+          if (h.id && !h.querySelector('.heading-anchor')) {
+            var a = document.createElement('a');
+            a.className = 'heading-anchor';
+            a.href = '#' + h.id;
+            a.setAttribute('aria-label', 'Link to section: ' + (h.textContent || '').trim());
+            a.textContent = '#';
+            h.appendChild(a);
+          }
+        });
+      }
     })();
   </script>
 </body>

@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "Mind and Hand: A reflection on MIT’s Executive MBA Program"
 date: 2022-06-04 04:18:22 +0000
 permalink: /mind-and-hand-a-reflection-on-mits-executive-mba-program/

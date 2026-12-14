@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "Focus Focus Focus"
 date: 2011-10-26 12:00:37 +0000
 permalink: /focus-focus-focus/

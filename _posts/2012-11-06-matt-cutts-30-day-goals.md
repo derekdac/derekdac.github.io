@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "Matt Cutts: 30-Day Goals"
 date: 2012-11-06 16:00:33 +0000
 permalink: /matt-cutts-30-day-goals/

@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "Why Goldilocks Didn’t Encounter Four Bears"
 date: 2012-11-09 21:16:18 +0000
 permalink: /why-goldilocks-didnt-encounter-four-bears/

@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "Let My People Go Surfing"
 date: 2010-07-16 12:00:28 +0000
 permalink: /let-my-people-go-surfing/
@@ -18,9 +17,8 @@ image: /assets/images/posts/2010-07-bk501_000.fpx_.jpg
 thumb: /assets/images/thumbs/2010-07-bk501_000.fpx_.jpg
 image_alt: "Let My People Go Surfing"
 ---
-
 <p>This book resonated deeply with me for a number of reasons. First, I love the outdoors and always have. During my college years I was constantly rock climbing, biking, and camping. I’ve grown a beard, slept in parks, and nearly blown myself up with a leaky stove.</p>
-<p>Second, I’m a gearhead. Learning about new gear is thrilling for me. My friends take me with them to <a href="http://www.rei.com/" rel="noopener noreferrer">REI</a> or <a href="http://www.ems.com/home/index.jsp" rel="noopener noreferrer">EMS</a> any time they need to purchase anything. If I were on commission, I’d be making a killing. Reading a gear designer explain the process they go through to create that gear fascinates me.</p>
+<p>Second, I’m a gearhead. Learning about new gear is thrilling for me. My friends take me with them to <a href="http://www.rei.com/" rel="noopener noreferrer">REI</a> or <a href="https://www.ems.com/" rel="noopener noreferrer">EMS</a> any time they need to purchase anything. If I were on commission, I’d be making a killing. Reading a gear designer explain the process they go through to create that gear fascinates me.</p>
 <p>Third, something in me loves reading the stories of “accidental companies” that somehow got off the ground and became successful. Patagonia has an extremely unique culture. Here’s your excerpt:</p>
 <blockquote><p>I’VE BEEN A BUSINESSMAN for almost 50 years. It’s as difficult for me to say those words as it is for someone to admit to being an alcoholic or a lawyer.I’ve never respected the profession. It’s business that has to take the majority of the blame for being the enemy of nature, for destroying native cultures, for taking from the poor and giving to the rich, and for poisoning the earth with the effluent from its factories. Yet business can produce food, cure disease, control population, employ people, and generally enrich our lives. And it can do these good things and make a profit without losing its soul.</p>
 <p>My company, Ventura, California–based Patagonia Inc., maker of technical outdoor apparel and gear, is an ongoing experiment. Founded in 1973, it exists to challenge conventional wisdom and present a new style of responsible enterprise. We believe the accepted model of capitalism, which necessitates endless growth and deserves the blame for the destruction of nature, must be displaced. Patagonia and its thousand employees have the means and the will to prove to the rest of the corporate world that doing the right thing makes for good, financially sound business.</p>

@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "Why Google is Better, Faster, and Cheaper"
 date: 2013-06-03 08:00:33 +0000
 permalink: /why-google-is-better-faster-and-cheaper/

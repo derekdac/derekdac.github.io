@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "Never Eat Alone"
 date: 2010-07-10 12:00:44 +0000
 permalink: /never-eat-alone/

@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "Re-Orienteering"
 date: 2011-01-27 22:41:54 +0000
 permalink: /re-orienteering/

@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "The Habits of a Vigorous Mind"
 date: 2011-10-21 12:00:24 +0000
 permalink: /the-habits-of-a-vigorous-mind/

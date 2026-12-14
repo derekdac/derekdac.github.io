@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "Throw a Good Party"
 date: 2013-05-20 12:00:12 +0000
 permalink: /throw-a-good-party/

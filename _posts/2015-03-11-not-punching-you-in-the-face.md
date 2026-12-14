@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "Not Punching You in the Face"
 date: 2015-03-11 11:00:26 +0000
 permalink: /not-punching-you-in-the-face/

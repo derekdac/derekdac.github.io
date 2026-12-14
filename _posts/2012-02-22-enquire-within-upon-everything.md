@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "Enquire Within Upon Everything"
 date: 2012-02-22 12:00:49 +0000
 permalink: /enquire-within-upon-everything/

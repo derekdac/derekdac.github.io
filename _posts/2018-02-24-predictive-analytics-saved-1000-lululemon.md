@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "How Predictive Analytics Saved me $1,000 at Lululemon"
 date: 2018-02-24 02:40:49 +0000
 permalink: /predictive-analytics-saved-1000-lululemon/

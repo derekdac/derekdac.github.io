@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "15 Pairs of Contradictory Proverbs"
 date: 2010-12-22 16:36:53 +0000
 permalink: /15-pairs-of-contradictory-proverbs/

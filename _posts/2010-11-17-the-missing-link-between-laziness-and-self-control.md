@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "The Missing Link Between Laziness and Self-control"
 date: 2010-11-17 22:16:53 +0000
 permalink: /the-missing-link-between-laziness-and-self-control/

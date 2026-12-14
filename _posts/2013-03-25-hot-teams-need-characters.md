@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "Hot Teams Need Characters"
 date: 2013-03-25 12:00:55 +0000
 permalink: /hot-teams-need-characters/

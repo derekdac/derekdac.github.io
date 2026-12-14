@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "How to Handle the Unexpected"
 date: 2011-04-15 14:02:11 +0000
 permalink: /how-to-handle-the-unexpected/

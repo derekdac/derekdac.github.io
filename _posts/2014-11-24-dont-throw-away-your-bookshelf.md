@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "Don’t Throw Away Your Bookshelf"
 date: 2014-11-24 20:22:48 +0000
 permalink: /dont-throw-away-your-bookshelf/

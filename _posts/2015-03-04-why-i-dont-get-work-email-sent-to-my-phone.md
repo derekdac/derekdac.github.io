@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "Why I Don’t Get Work Email Sent to My Phone"
 date: 2015-03-04 01:55:38 +0000
 permalink: /why-i-dont-get-work-email-sent-to-my-phone/

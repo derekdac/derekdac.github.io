@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "Why Quantity Generally Beats Quality"
 date: 2015-02-14 12:57:39 +0000
 permalink: /why-quantity-generally-beats-quality/

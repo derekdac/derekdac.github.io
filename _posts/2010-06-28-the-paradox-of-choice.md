@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "Someone Who Understands You Better Than You Understand Yourself"
 date: 2010-06-28 15:37:07 +0000
 permalink: /the-paradox-of-choice/

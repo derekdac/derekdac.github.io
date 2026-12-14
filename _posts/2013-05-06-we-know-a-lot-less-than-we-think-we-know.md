@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "We Know a Lot Less Than We Think We Know"
 date: 2013-05-06 12:00:25 +0000
 permalink: /we-know-a-lot-less-than-we-think-we-know/
@@ -8,8 +7,7 @@ categories:
   - passalong
 description: "A close friend of mine is pregnant and travels frequently for work. She always refuses the full-body scanners and opts for a pat-down instead. She jokes that..."
 ---
-
-<p>A close friend of mine is pregnant and travels frequently for work. She always refuses the full-body scanners and opts for a pat-down instead. She jokes that she’s been felt up in almost every airport in the US. Every time she refuses the full-body scan, the workers insist that it is completely safe. Yeah, <a href="http://www.ted.com/talks/margaret_heffernan_dare_to_disagree.html" rel="noopener noreferrer">that’s what they said about the x-ray machine too</a>.</p>
+<p>A close friend of mine is pregnant and travels frequently for work. She always refuses the full-body scanners and opts for a pat-down instead. She jokes that she’s been felt up in almost every airport in the US. Every time she refuses the full-body scan, the workers insist that it is completely safe. Yeah, <a href="https://www.ted.com/talks/margaret_heffernan_dare_to_disagree" rel="noopener noreferrer">that’s what they said about the x-ray machine too</a>.</p>
 <p>We know a lot less than we think we know. One mind-boggling example of this is baby formula. In his book “In Defense of Food”, Michael Pollen traces the evolution of baby formula and its frequent missteps.</p>
 <p>“Nutrients themselves had been around as a concept and a set of words since early in the nineteenth century. That was when William Prout, an English doctor and chemist, identified the three principal constituents of food — protein, fat, and carbohydrates — that would come to be known as macronutrients. Building on Prout’s discovery, Justus von Liebig, the great German scientist credited as one of the founders of organic chemistry, added a couple of minerals to the big three and declared that the mystery of animal nutrition — how food turns into flesh and energy — had been solved. This is the very same Liebig who identified the macronutrients in soil — nitrogen, phosphorus, and potassium (known to farmers and gardeners by their periodic table initials, N, P, and K). Liebig claimed that all that plants need to live and grow are these three chemicals, period. As with the plant, so with the person: In 1842, Liebig proposed a theory of metabolism that explained life strictly in terms of a small handful of chemical nutrients, without recourse to metaphysical forces such as “vitalism.”</p>
 <p>Having cracked the mystery of human nutrition, Liebig went on to develop a meat extract – Liebig’s Extractum Carnis – that has come down to us as bouillon and concocted the first baby formula, consisting of cow’s milk, wheat flour, malted flour, and potassium bicarbonate.</p>

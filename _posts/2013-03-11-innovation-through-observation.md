@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "Innovation Through Observation"
 date: 2013-03-11 12:00:51 +0000
 permalink: /innovation-through-observation/

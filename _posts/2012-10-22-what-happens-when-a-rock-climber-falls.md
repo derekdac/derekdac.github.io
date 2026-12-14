@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "What Happens When a Rock Climber Falls?"
 date: 2012-10-22 16:00:51 +0000
 permalink: /what-happens-when-a-rock-climber-falls/
@@ -10,8 +9,7 @@ image: /assets/images/posts/2012-10-falling-climber-lanny-johnson-7709961.jpg
 thumb: /assets/images/thumbs/2012-10-falling-climber-lanny-johnson-7709961.jpg
 image_alt: "What happens when a rock climber falls?"
 ---
-
-<p>The best summer of my life was spent as a camp counselor at <a href="http://navajotrails.com/" rel="noopener noreferrer">Navajo Trails Adventure Camp</a>. The camp is an amazing and unorthodox place for kids. Camp headquarters are in Bicknell, UT, near Capitol Reef State Park. If you show up on a Wednesday, however, you’ll find the camp practically deserted. Each week, the youth embark on a different weeklong adventure: horseback riding, backpacking, mountain biking, waterskiing, rock climbing, kayaking, etc.</p>
+<p>The best summer of my life was spent as a camp counselor at Navajo Trails Adventure Camp. The camp is an amazing and unorthodox place for kids. Camp headquarters are in Bicknell, UT, near Capitol Reef State Park. If you show up on a Wednesday, however, you’ll find the camp practically deserted. Each week, the youth embark on a different weeklong adventure: horseback riding, backpacking, mountain biking, waterskiing, rock climbing, kayaking, etc.</p>
 <p>My official title was “Backpacking and Mountain Biking Counselor”, but we all wore a lot of hats. One week I was assigned to go rock climbing with the group in Maple Canyon. Maple Canyon is one of nature’s irregularities: the debris from retreating glaciers cemented itself together, leaving a conglomerate mess of medium-size round rocks sticking out of a concrete-like substance.</p>
 <p>Being one of the counselors (and an experienced rock climber) I went up first to set a lot of the routes, which is called lead climbing. The lead climber wears a harness tied to one end of a rope, which feeds through the belay device of the climber’s partner. The belayer lets out rope as the lead climber ascends and brakes in case of a fall. Security comes from clipping into metal bolts that have been drilled into the rock wall, usually six to ten feet apart.</p>
 <p>At any time, the lead climber can fall at least double the distance from the last protection they placed. A climber who is five feet above the last bolt will fall at least ten feet. It can be scary, especially when the bolts are spread far apart.</p>
@@ -26,4 +24,4 @@ image_alt: "What happens when a rock climber falls?"
 <p>1) I fell because I was mentally tired, not because I was physically unable. I psyched myself out. Sometimes our bodies are much stronger than our minds.</p>
 <p>2) Derek Bryan instinctively braked to stop me. It was something he had practiced over and over again, so he didn’t even need to think about it when the skill was needed. It was automatic.</p>
 <p>3) When the horse bucks you off, get right back on.</p>
-<p>4) <a href="http://navajotrails.com/" rel="noopener noreferrer">Navajo Trails</a> is an amazing (and safe) place. If you have children ages 8-16 who want to go to summer camp, I highly recommend it. The staff is amazing and the adventures are unforgettable. I plan on sending my kids there (when I have kids).</p>
+<p>4) Navajo Trails is an amazing (and safe) place. If you have children ages 8-16 who want to go to summer camp, I highly recommend it. The staff is amazing and the adventures are unforgettable. I plan on sending my kids there (when I have kids).</p>

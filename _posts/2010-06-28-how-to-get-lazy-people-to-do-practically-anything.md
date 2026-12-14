@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "How To Get Lazy People To Do Practically Anything"
 date: 2010-06-28 16:47:02 +0000
 permalink: /how-to-get-lazy-people-to-do-practically-anything/

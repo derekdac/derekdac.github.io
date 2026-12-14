@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "Tear It Down"
 date: 2022-06-04 03:13:54 +0000
 permalink: /tear-it-down/

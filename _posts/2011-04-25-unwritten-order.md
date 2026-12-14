@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "Please Do Not Form An Orderly Line"
 date: 2011-04-25 13:03:09 +0000
 permalink: /unwritten-order/

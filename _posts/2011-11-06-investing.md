@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "Investing"
 date: 2011-11-06 12:00:01 +0000
 permalink: /investing/

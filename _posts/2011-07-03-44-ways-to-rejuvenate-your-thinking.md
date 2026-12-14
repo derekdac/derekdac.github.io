@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "44 Ways to Rejuvenate Your Thinking"
 date: 2011-07-03 12:07:32 +0000
 permalink: /44-ways-to-rejuvenate-your-thinking/

@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "The State Park that Does Things Right"
 date: 2011-04-06 14:00:17 +0000
 permalink: /the-state-park-that-does-things-right/
@@ -13,8 +12,7 @@ image: /assets/images/posts/2011-04-mountmonadnock.jpg
 thumb: /assets/images/thumbs/2011-04-mountmonadnock.jpg
 image_alt: "The State Park that Does Things Right"
 ---
-
-<p>As I pulled up to the gate at <a href="http://www.nhstateparks.org/explore/state-parks/monadnock-state-park.aspx" rel="noopener noreferrer">Monadnock State Park</a> in Jaffrey, New Hampshire, the first thing I noticed was the nearly-full parking lot. It was mid-March, and there was still plenty of snow on top of <a href="http://en.wikipedia.org/wiki/Mount_Monadnock" rel="noopener noreferrer">Mt. Monadnock</a>. Perhaps I shouldn’t have been surprised – Mt. Monadnock second-most climbed mountain in the world, slightly trailing Mt. Fuji in Japan. <a href="/self-reliance/">Emerson</a>, Thoreau, and Twain all stood on its round, rocky summit.<br/>
+<p>As I pulled up to the gate at <a href="https://www.nhstateparks.org/find-parks-trails/monadnock-state-park" rel="noopener noreferrer">Monadnock State Park</a> in Jaffrey, New Hampshire, the first thing I noticed was the nearly-full parking lot. It was mid-March, and there was still plenty of snow on top of <a href="http://en.wikipedia.org/wiki/Mount_Monadnock" rel="noopener noreferrer">Mt. Monadnock</a>. Perhaps I shouldn’t have been surprised – Mt. Monadnock second-most climbed mountain in the world, slightly trailing Mt. Fuji in Japan. <a href="/self-reliance/">Emerson</a>, Thoreau, and Twain all stood on its round, rocky summit.<br/>
  <br/>
 The Park Ranger handed me two entry tickets to display in my windshield. Printed on the tickets was the following statement:<br/>
  <br/>

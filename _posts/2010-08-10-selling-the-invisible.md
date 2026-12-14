@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "Selling the Invisible"
 date: 2010-08-10 19:06:19 +0000
 permalink: /selling-the-invisible/

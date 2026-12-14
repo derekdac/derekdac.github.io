@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "Predictably Irrational"
 date: 2010-09-27 01:35:50 +0000
 permalink: /predictably-irrational/

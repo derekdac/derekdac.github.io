@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "The Abilene Paradox"
 date: 2011-09-06 18:21:28 +0000
 permalink: /the-abilene-paradox/
@@ -8,8 +7,7 @@ categories:
   - passalong
 description: "Some stories just stick with you. This is one of them, told by professor Jerry B. Harvey. Link to the original article here. The July afternoon in Coleman..."
 ---
-
-<p>Some stories just stick with you. This is one of them, told by professor Jerry B. Harvey. Link to the original article <a href="http://www.xecu.net/schaller/management/abilene.pdf" rel="noopener noreferrer">here</a>.</p>
+<p>Some stories just stick with you. This is one of them, told by professor Jerry B. Harvey. Link to the original article <a href="https://web.mit.edu/curhan/www/docs/Articles/15341_Readings/Group_Dynamics/Harvey_Abilene_Paradox.pdf" rel="noopener noreferrer">here</a>.</p>
 <p><img alt="The Abilene Paradox" decoding="async" loading="lazy" src="/assets/images/posts/2011-08-paradox-sign11.jpg"/></p>
 <blockquote><p>The July afternoon in Coleman, Texas (population 5,607) was particularly hot—104 degrees as measured by the Walgreen’s Rexall Ex-Lax temperature gauge. In addition, the wind was blowing fine-gained West Texas topsoil through the house. But the afternoon was still tolerable—even potentially enjoyable. There was a fan going on the back porch; there was cold lemonade; and finally, there was entertainment. Dominoes. Perfect for the conditions. The game required little more physical exertion than an occasional mumbled comment, “Shuffle ‘em,” and an unhurried movement of the arm to place the spots in the appropriate perspective on the table. All in all, it had the makings of an agreeable Sunday afternoon in Coleman—this is, it was until my father-in-law suddenly said, “Let’s get in the car and go to Abilene and have dinner at the cafeteria.”</p>
 <p>I thought, “What, go to Abilene? Fifty-three miles? In this dust storm and heat? And in an unairconditioned 1958 Buick?”</p>

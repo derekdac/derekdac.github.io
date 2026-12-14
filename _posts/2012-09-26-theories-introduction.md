@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "Theories: An Introduction"
 date: 2012-09-26 15:07:13 +0000
 permalink: /theories-introduction/

@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "The Upcoming Genetic Ethical Dilemma"
 date: 2011-05-26 21:45:51 +0000
 permalink: /the-upcoming-genetic-ethical-dilemma/

@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "Living, Loving & Learning"
 date: 2015-03-31 14:00:50 +0000
 permalink: /living-loving-learning/
@@ -10,8 +9,7 @@ image: /assets/images/posts/2015-03-leo-buscaglia.jpg
 thumb: /assets/images/thumbs/2015-03-leo-buscaglia.jpg
 image_alt: "Living, Loving & Learning"
 ---
-
-<p>There are books that should be re-read every year. <a href="http://www.amazon.com/Living-Loving-Learning-Leo-Buscaglia/dp/0449901815" rel="noopener noreferrer">Living, Loving &amp; Learning by Leo Buscaglia</a> is one of them. The story behind how I came across the book is interesting, so bear with me as I share it.</p>
+<p>There are books that should be re-read every year. <a href="https://www.amazon.com/Living-Loving-Learning-Leo-Buscaglia/dp/0449901815" rel="noopener noreferrer">Living, Loving &amp; Learning by Leo Buscaglia</a> is one of them. The story behind how I came across the book is interesting, so bear with me as I share it.</p>
 <p>In college I set Wikipedia’s random page generator as my home page. Every time I opened a browser I would be shown a random Wikipedia entry. One day I opened to <a href="https://en.wikipedia.org/wiki/Leo_Buscaglia" rel="noopener noreferrer">Leo Buscaglia’s Wikipedia page</a>. </p>
 <blockquote><p>Felice Leonardo “Leo” Buscaglia PhD (March 31, 1924 – June 12, 1998), also known as “Dr. Love,” was an American author and motivational speaker, and a professor in the Department of Special Education at the University of Southern California… While teaching at USC, Buscaglia was moved by a student’s suicide to contemplate human disconnectedness and the meaning of life, and began a non-credit class he called Love 1A.</p></blockquote>
 <p>That fascinated me, and his name stuck in my mind.</p>

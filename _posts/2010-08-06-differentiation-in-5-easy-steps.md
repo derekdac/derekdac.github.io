@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "Differentiation in 5 Easy Steps"
 date: 2010-08-06 05:18:36 +0000
 permalink: /differentiation-in-5-easy-steps/

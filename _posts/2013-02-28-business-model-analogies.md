@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "You Need a New Business Model"
 date: 2013-02-28 02:35:16 +0000
 permalink: /business-model-analogies/

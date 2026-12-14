@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "6 Techniques to Get Anything You Want"
 date: 2011-04-04 20:44:59 +0000
 permalink: /6-techniques-to-get-whatever-you-want/

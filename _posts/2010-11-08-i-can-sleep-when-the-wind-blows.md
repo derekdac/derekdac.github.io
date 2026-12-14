@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "I Can Sleep When the Wind Blows"
 date: 2010-11-08 17:36:09 +0000
 permalink: /i-can-sleep-when-the-wind-blows/

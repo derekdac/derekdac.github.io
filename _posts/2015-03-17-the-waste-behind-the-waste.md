@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "The Waste Behind the Waste"
 date: 2015-03-17 10:00:44 +0000
 permalink: /the-waste-behind-the-waste/

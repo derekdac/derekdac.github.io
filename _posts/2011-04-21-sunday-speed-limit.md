@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "Sunday Speed Limit"
 date: 2011-04-21 13:45:12 +0000
 permalink: /sunday-speed-limit/

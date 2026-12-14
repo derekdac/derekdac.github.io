@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "How a Tourist Can Help You with Your Startup"
 date: 2010-07-26 14:00:39 +0000
 permalink: /how-a-tourist-can-help-you-with-your-startup/

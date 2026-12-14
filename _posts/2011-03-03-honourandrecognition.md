@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "Honour and Recognition"
 date: 2011-03-03 03:45:58 +0000
 permalink: /honourandrecognition/

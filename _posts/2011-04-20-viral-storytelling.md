@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "Viral Storytelling"
 date: 2011-04-20 20:11:02 +0000
 permalink: /viral-storytelling/

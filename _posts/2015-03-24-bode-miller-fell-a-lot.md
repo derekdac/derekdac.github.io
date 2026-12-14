@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "Bode Miller Fell a Lot"
 date: 2015-03-24 10:00:13 +0000
 permalink: /bode-miller-fell-a-lot/
