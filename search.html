@@ -1,0 +1,46 @@
+---
+layout: default
+title: Search
+description: "Search all articles, book excerpts, and essays by Derek Christensen."
+permalink: /search/
+---
+
+<section class="page-single">
+  <div class="container reading-container">
+    <header class="page-header">
+      <p class="page-kicker">Explore</p>
+      <h1>Search</h1>
+      <p class="page-intro">Search across all {{ site.posts.size }} posts by title, topic, tag, or keyword.</p>
+    </header>
+
+    <div class="search-page-box">
+      <div class="search-input-wrap">
+        <svg class="search-input-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+        <label for="search-page-input" class="sr-only">Search articles</label>
+        <input
+          type="search"
+          id="search-page-input"
+          class="search-page-input"
+          placeholder="Search titles, books, authors, or ideas..."
+          autocomplete="off"
+          autofocus
+        >
+      </div>
+
+      <div class="search-filters" role="group" aria-label="Filter by category">
+        <button type="button" class="search-filter-btn is-active" data-search-cat="all">All</button>
+        {% for cat_entry in site.data.categories %}
+          {% assign cat_slug = cat_entry[0] %}
+          {% assign cat_info = cat_entry[1] %}
+          <button type="button" class="search-filter-btn" data-search-cat="{{ cat_slug }}">{{ cat_info.name }}</button>
+        {% endfor %}
+      </div>
+    </div>
+
+    <p class="search-status" id="search-page-status" aria-live="polite"></p>
+    <div class="search-results-list" id="search-page-results"></div>
+  </div>
+</section>
