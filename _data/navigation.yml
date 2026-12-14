@@ -13,8 +13,6 @@ header:
     url: /archive/
   - label: About
     url: /about/
-  - label: Contact
-    url: /contact/
 
 footer:
   - label: Home
@@ -35,5 +33,3 @@ footer:
     url: /search/
   - label: About
     url: /about/
-  - label: Contact
-    url: /contact/

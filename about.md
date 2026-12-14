@@ -4,6 +4,7 @@ title: About
 description: "About Derek Christensen — avid reader, technologist, and writer sharing ideas, book excerpts, and observations."
 permalink: /about/
 redirect_from:
+  - /contact/
   - /author/derek/
 image: /assets/images/derek-portrait.jpg
 image_alt: "Portrait of Derek Christensen"
@@ -29,7 +30,7 @@ image_alt: "Portrait of Derek Christensen"
 
       <p>The other categories are all fairly self-explanatory. You&rsquo;ll figure them out.</p>
 
-      <p>I&rsquo;d love to hear from you &mdash; please <a href="/contact/">send me a message</a> or reach out on <a href="https://twitter.com/derekdac" target="_blank" rel="noopener noreferrer">X (@derekdac)</a>. Some of my favorite things to receive are book recommendations.</p>
+      <p>I&rsquo;d love to hear from you &mdash; feel free to reach out on <a href="https://twitter.com/derekdac" target="_blank" rel="noopener noreferrer">X (@derekdac)</a>. Some of my favorite things to receive are book recommendations.</p>
 
       <p>Why are you still reading? Go explore the site! Here are some of my favorite posts to get you started:</p>
 
