@@ -140,59 +140,104 @@
   }
 
   // ---------------------------------------------------------------------------
-  // 1. Global Cmd/Ctrl + K Search Modal
+  // 1. In-Place Header Search Dropdown
   // ---------------------------------------------------------------------------
-  var modal = document.getElementById('search-modal');
-  var modalInput = document.getElementById('search-modal-input');
-  var modalResults = document.getElementById('search-modal-results');
+  var dropdown = document.getElementById('search-dropdown');
+  var dropdownInput = document.getElementById('search-dropdown-input');
+  var dropdownResults = document.getElementById('search-dropdown-results');
   var openBtn = document.getElementById('search-open-btn');
-  var lastFocused = null;
+  var closeBtn = document.getElementById('search-close-btn');
+  var navToggle = document.querySelector('.nav-toggle');
+  var navMenu = document.getElementById('primary-menu');
 
-  function openModal() {
-    if (!modal || !modalInput) return;
-    lastFocused = document.activeElement;
-    modal.hidden = false;
-    document.body.classList.add('search-modal-open');
-    modalInput.focus();
-    modalInput.select();
+  function isDropdownOpen() {
+    return Boolean(dropdown && !dropdown.hidden);
+  }
+
+  function openDropdown() {
+    if (!dropdown || !dropdownInput) return;
+    // Close mobile menu if it's open so they don't overlap
+    if (navToggle && navMenu && navMenu.classList.contains('is-open')) {
+      navMenu.classList.remove('is-open');
+      navToggle.setAttribute('aria-expanded', 'false');
+    }
+    dropdown.hidden = false;
+    if (openBtn) openBtn.setAttribute('aria-expanded', 'true');
+    try {
+      dropdownInput.focus({ preventScroll: true });
+    } catch (e) {
+      dropdownInput.focus();
+    }
     loadIndex().catch(function () {
-      if (modalResults) modalResults.innerHTML = '<p class="search-empty">Unable to load search index.</p>';
+      if (dropdownResults) {
+        dropdownResults.hidden = false;
+        dropdownResults.innerHTML = '<p class="search-empty">Unable to load search index.</p>';
+      }
     });
   }
 
-  function closeModal() {
-    if (!modal || modal.hidden) return;
-    modal.hidden = true;
-    document.body.classList.remove('search-modal-open');
-    if (lastFocused && typeof lastFocused.focus === 'function') {
-      lastFocused.focus();
+  function closeDropdown(restoreFocus) {
+    if (!isDropdownOpen()) return;
+    dropdown.hidden = true;
+    if (openBtn) openBtn.setAttribute('aria-expanded', 'false');
+    if (restoreFocus && openBtn) {
+      try {
+        openBtn.focus({ preventScroll: true });
+      } catch (e) {
+        openBtn.focus();
+      }
     }
   }
 
   if (openBtn) {
-    openBtn.addEventListener('click', openModal);
+    openBtn.addEventListener('click', function () {
+      if (isDropdownOpen()) closeDropdown(false);
+      else openDropdown();
+    });
   }
 
-  if (modal) {
-    modal.querySelectorAll('[data-search-close]').forEach(function (el) {
-      el.addEventListener('click', closeModal);
+  if (closeBtn) {
+    closeBtn.addEventListener('click', function () {
+      if (dropdownInput && dropdownInput.value) {
+        dropdownInput.value = '';
+        if (dropdownResults) {
+          dropdownResults.hidden = true;
+          dropdownResults.innerHTML = '';
+        }
+        dropdownInput.focus({ preventScroll: true });
+      } else {
+        closeDropdown(true);
+      }
+    });
+  }
+
+  // Close search dropdown when clicking outside the nav bar
+  document.addEventListener('click', function (e) {
+    if (!isDropdownOpen()) return;
+    var navBar = dropdown.closest('.site-nav-bar');
+    if (navBar && !navBar.contains(e.target)) {
+      closeDropdown(false);
+    }
+  });
+
+  // Close search dropdown if the user opens the mobile menu
+  if (navToggle) {
+    navToggle.addEventListener('click', function () {
+      if (isDropdownOpen()) closeDropdown(false);
     });
   }
 
   document.addEventListener('keydown', function (e) {
-    if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
+    if (!isDropdownOpen()) return;
+    if (e.key === 'Escape') {
       e.preventDefault();
-      if (modal && !modal.hidden) closeModal();
-      else openModal();
+      closeDropdown(true);
       return;
     }
-    if (e.key === 'Escape' && modal && !modal.hidden) {
-      e.preventDefault();
-      closeModal();
-      return;
-    }
-    if (modal && !modal.hidden && (e.key === 'ArrowDown' || e.key === 'ArrowUp' || e.key === 'Enter')) {
-      var items = modalResults ? Array.prototype.slice.call(modalResults.querySelectorAll('.search-result-item')) : [];
+    if (e.key === 'ArrowDown' || e.key === 'ArrowUp' || e.key === 'Enter') {
+      var items = dropdownResults
+        ? Array.prototype.slice.call(dropdownResults.querySelectorAll('.search-result-item'))
+        : [];
       if (!items.length) return;
       var curIdx = items.findIndex(function (el) { return el.classList.contains('is-selected'); });
       if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
@@ -203,7 +248,7 @@
           : (curIdx <= 0 ? items.length - 1 : curIdx - 1);
         items[nextIdx].classList.add('is-selected');
         items[nextIdx].scrollIntoView({ block: 'nearest' });
-      } else if (e.key === 'Enter' && document.activeElement === modalInput) {
+      } else if (e.key === 'Enter' && document.activeElement === dropdownInput) {
         var active = items[curIdx >= 0 ? curIdx : 0];
         if (active) {
           e.preventDefault();
@@ -213,20 +258,22 @@
     }
   });
 
-  if (modalInput && modalResults) {
-    modalInput.addEventListener('input', function () {
-      var val = modalInput.value.trim();
+  if (dropdownInput && dropdownResults) {
+    dropdownInput.addEventListener('input', function () {
+      var val = dropdownInput.value.trim();
       if (!val) {
-        modalResults.innerHTML = '<p class="search-hint">Start typing to search posts, book excerpts, and ideas.</p>';
+        dropdownResults.hidden = true;
+        dropdownResults.innerHTML = '';
         return;
       }
       loadIndex().then(function (posts) {
         var res = runSearch(posts, val, 'all');
-        var html = renderResultsHtml(res.results, res.terms, 8);
-        if (res.results.length > 8) {
+        var html = renderResultsHtml(res.results, res.terms, 6);
+        if (res.results.length > 6) {
           html += '<a class="search-more-link" href="/search/?q=' + encodeURIComponent(val) + '">View all ' + res.results.length + ' results &rarr;</a>';
         }
-        modalResults.innerHTML = html;
+        dropdownResults.innerHTML = html;
+        dropdownResults.hidden = false;
       });
     });
   }
@@ -277,7 +324,6 @@
       });
     });
 
-    // Hydrate from ?q= parameter on page load
     try {
       var params = new URLSearchParams(window.location.search);
       var initialQ = params.get('q');

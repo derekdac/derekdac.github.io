@@ -97,34 +97,10 @@
   font-family: var(--font-sans);
 }
 
-.nav-search-btn {
-  gap: 0.4rem;
-  padding: 0.28rem 0.5rem;
-  border: 1px solid rgba(255, 255, 255, 0.16);
-  background: rgba(255, 255, 255, 0.04);
-}
-
-.nav-search-btn:hover {
-  border-color: rgba(255, 255, 255, 0.35);
-  color: #ffffff;
-}
-
-.nav-search-kbd {
-  display: none;
-  font-size: 0.68rem;
-  font-weight: 600;
-  letter-spacing: 0.03em;
-  opacity: 0.85;
-}
-
-@media (min-width: 960px) {
-  .nav-search-kbd {
-    display: inline;
-  }
-}
-
 .nav-social a:hover,
-.theme-toggle:hover {
+.theme-toggle:hover,
+.nav-search-btn:hover,
+.nav-search-btn[aria-expanded="true"] {
   color: #ffffff;
 }
 

@@ -24,12 +24,11 @@
     </ul>
 
     <div class="nav-actions">
-      <button type="button" class="nav-search-btn" id="search-open-btn" aria-label="Search articles (Cmd+K)" title="Search (Cmd/Ctrl + K)">
+      <button type="button" class="nav-search-btn" id="search-open-btn" aria-expanded="false" aria-controls="search-dropdown" aria-label="Search articles" title="Search">
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
           <circle cx="11" cy="11" r="8"></circle>
           <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
         </svg>
-        <span class="nav-search-kbd" aria-hidden="true">&#8984;K</span>
       </button>
 
       <div class="nav-social">
@@ -64,6 +63,36 @@
           <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
         </svg>
       </button>
+    </div>
+  </div>
+
+  <div class="search-dropdown" id="search-dropdown" role="search" aria-label="Site search" hidden>
+    <div class="container search-dropdown-container">
+      <div class="search-dropdown-panel">
+        <div class="search-dropdown-bar">
+          <svg class="search-dropdown-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <label for="search-dropdown-input" class="sr-only">Search articles</label>
+          <input
+            type="search"
+            id="search-dropdown-input"
+            class="search-dropdown-input"
+            placeholder="Search posts..."
+            autocomplete="off"
+            spellcheck="false"
+          >
+          <button type="button" class="search-dropdown-close" id="search-close-btn" aria-label="Close search">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+
+        <div class="search-dropdown-results" id="search-dropdown-results" role="region" aria-live="polite" hidden></div>
+      </div>
     </div>
   </div>
 </nav>
