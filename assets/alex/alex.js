@@ -72,7 +72,7 @@
     var ctx = canvas.getContext("2d");
     var width = (canvas.width = window.innerWidth);
     var height = (canvas.height = window.innerHeight);
-    var colors = ["#1d5fd1", "#15803d", "#d97706", "#dc2626", "#0e7490", "#eab308"];
+    var colors = ["#00ff88", "#00e5ff", "#ffb833", "#ff4d6d", "#a3ff12", "#e4fce9"];
     var pieces = [];
     var count = 110;
 
