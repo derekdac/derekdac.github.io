@@ -1,0 +1,1548 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Spring Break 2027 — Family Pitch Deck</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --bg: #0b0d11;
+    --ink: #f7f4ee;
+    --muted: rgba(247, 244, 238, 0.78);
+    --accent: #e7b86a;
+    --accent-soft: rgba(231, 184, 106, 0.18);
+    --glass: rgba(11, 13, 17, 0.56);
+    --glass-border: rgba(255, 255, 255, 0.16);
+    --serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+    --sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    width: 100%; height: 100%;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--sans);
+    overflow: hidden;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .deck {
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+  }
+
+  .slide {
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1), visibility 0.65s;
+    overflow: hidden;
+    background: var(--bg);
+  }
+  .slide.active {
+    opacity: 1;
+    visibility: visible;
+    z-index: 2;
+  }
+
+  .slide-bg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transform: scale(1.02);
+    transition: transform 9s ease-out;
+  }
+  .slide.active .slide-bg {
+    transform: scale(1.09);
+  }
+
+  .scrim-hero {
+    position: absolute;
+    inset: 0;
+    background:
+      linear-gradient(180deg, rgba(8,10,14,0.42) 0%, rgba(8,10,14,0.08) 38%, rgba(8,10,14,0.38) 65%, rgba(8,10,14,0.88) 100%),
+      linear-gradient(90deg, rgba(8,10,14,0.52) 0%, rgba(8,10,14,0.0) 55%);
+  }
+
+  .scrim-detail {
+    position: absolute;
+    inset: 0;
+    background:
+      linear-gradient(180deg, rgba(8,10,14,0.45) 0%, rgba(8,10,14,0.06) 40%, rgba(8,10,14,0.82) 100%),
+      linear-gradient(90deg, rgba(8,10,14,0.72) 0%, rgba(8,10,14,0.22) 48%, rgba(8,10,14,0.0) 100%);
+  }
+
+  .scrim-cover {
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at 50% 42%, rgba(8,10,14,0.18) 0%, rgba(8,10,14,0.72) 100%),
+                linear-gradient(180deg, rgba(8,10,14,0.45) 0%, rgba(8,10,14,0.15) 50%, rgba(8,10,14,0.82) 100%);
+  }
+
+  .slide-inner {
+    position: relative;
+    z-index: 3;
+    width: 100%;
+    height: 100%;
+    padding: clamp(28px, 4.2vw, 60px) clamp(28px, 5vw, 76px) 92px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+
+  /* Top bar inside slide */
+  .top-meta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+  }
+  .eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--accent);
+    text-shadow: 0 2px 12px rgba(0,0,0,0.6);
+  }
+  .eyebrow-dot {
+    width: 6px; height: 6px; border-radius: 50%; background: var(--accent);
+  }
+  .top-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .badge-num {
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: rgba(247,244,238,0.82);
+    background: var(--glass);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid var(--glass-border);
+    padding: 7px 13px;
+    border-radius: 999px;
+  }
+
+  .vote-btn {
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    font-family: var(--sans);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--ink);
+    background: var(--glass);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid var(--glass-border);
+    padding: 7px 14px;
+    border-radius: 999px;
+    transition: all 0.2s ease;
+  }
+  .vote-btn:hover { background: rgba(255,255,255,0.2); transform: translateY(-1px); }
+  .vote-btn.voted {
+    background: rgba(231, 184, 106, 0.26);
+    border-color: var(--accent);
+    color: #ffe3ad;
+  }
+
+  /* Cover */
+  .cover-center {
+    text-align: center;
+    max-width: 900px;
+    margin: auto;
+  }
+  .cover-kicker {
+    font-size: 13px;
+    letter-spacing: 0.24em;
+    text-transform: uppercase;
+    color: var(--accent);
+    font-weight: 600;
+    margin-bottom: 18px;
+  }
+  .cover-title {
+    font-family: var(--serif);
+    font-size: clamp(54px, 8.8vw, 122px);
+    font-weight: 600;
+    line-height: 0.94;
+    letter-spacing: -0.02em;
+    text-shadow: 0 8px 40px rgba(0,0,0,0.45);
+    margin-bottom: 22px;
+  }
+  .cover-sub {
+    font-size: clamp(16px, 1.8vw, 22px);
+    font-weight: 300;
+    color: var(--muted);
+    max-width: 680px;
+    margin: 0 auto 32px;
+    line-height: 1.5;
+  }
+  .cover-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: var(--accent);
+    color: #13110d;
+    border: none;
+    border-radius: 999px;
+    padding: 14px 28px;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    cursor: pointer;
+    box-shadow: 0 12px 36px rgba(0,0,0,0.4);
+    transition: transform 0.2s ease, filter 0.2s ease;
+  }
+  .cover-cta:hover { transform: translateY(-2px); filter: brightness(1.06); }
+  .cover-stats {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 26px;
+  }
+
+  /* Hero slide bottom */
+  .hero-content {
+    max-width: 820px;
+  }
+  .hero-title {
+    font-family: var(--serif);
+    font-size: clamp(50px, 7.6vw, 108px);
+    font-weight: 600;
+    line-height: 0.93;
+    letter-spacing: -0.02em;
+    text-shadow: 0 6px 32px rgba(0,0,0,0.55);
+    margin-bottom: 8px;
+  }
+  .hero-places {
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: clamp(20px, 2.3vw, 30px);
+    color: rgba(255, 244, 214, 0.92);
+    margin-bottom: 16px;
+    text-shadow: 0 4px 18px rgba(0,0,0,0.65);
+  }
+  .hero-pitch {
+    font-size: clamp(15px, 1.55vw, 19px);
+    font-weight: 300;
+    line-height: 1.5;
+    color: rgba(247,244,238,0.92);
+    max-width: 650px;
+    margin-bottom: 22px;
+    text-shadow: 0 2px 14px rgba(0,0,0,0.7);
+  }
+  .pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .pill {
+    font-size: 12.5px;
+    font-weight: 500;
+    color: var(--ink);
+    background: var(--glass);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid var(--glass-border);
+    padding: 8px 14px;
+    border-radius: 999px;
+  }
+  .pill strong { color: var(--accent); font-weight: 600; }
+
+  /* Detail slide glass card */
+  .detail-layout {
+    display: grid;
+    grid-template-columns: minmax(320px, 470px) 1fr;
+    align-items: end;
+    gap: 28px;
+  }
+  .glass-card {
+    background: rgba(11, 13, 18, 0.68);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    border: 1px solid rgba(255,255,255,0.16);
+    border-radius: 20px;
+    padding: clamp(22px, 2.6vw, 32px);
+    box-shadow: 0 24px 60px rgba(0,0,0,0.45);
+  }
+  .detail-heading {
+    font-family: var(--serif);
+    font-size: clamp(32px, 3.6vw, 46px);
+    font-weight: 600;
+    line-height: 1.04;
+    margin-bottom: 14px;
+  }
+  .detail-label {
+    font-size: 10.5px;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin: 16px 0 8px;
+  }
+  .detail-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+  }
+  .detail-list li {
+    font-size: 14.5px;
+    line-height: 1.45;
+    color: rgba(247,244,238,0.92);
+    padding-left: 16px;
+    position: relative;
+  }
+  .detail-list li::before {
+    content: "";
+    position: absolute;
+    left: 0; top: 8px;
+    width: 6px; height: 6px;
+    border-radius: 50%;
+    background: var(--accent);
+  }
+  .detail-foot {
+    margin-top: 18px;
+    padding-top: 14px;
+    border-top: 1px solid rgba(255,255,255,0.14);
+    font-size: 13px;
+    line-height: 1.45;
+    color: rgba(247,244,238,0.82);
+  }
+  .detail-foot strong { color: #ffe3ad; }
+  .photo-caption-pill {
+    justify-self: end;
+    font-size: 12px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: rgba(247,244,238,0.88);
+    background: rgba(11,13,18,0.52);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.16);
+    padding: 8px 14px;
+    border-radius: 999px;
+  }
+
+  /* Iceland slide special */
+  .iceland-routes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 16px;
+  }
+  .iceland-chip {
+    background: rgba(111, 224, 198, 0.14);
+    border: 1px solid rgba(111, 224, 198, 0.48);
+    color: #d7fff4;
+    padding: 8px 14px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 500;
+  }
+
+  /* Ballot / Final Grid Slide */
+  .ballot-slide {
+    background: linear-gradient(155deg, #0d1016 0%, #141923 55%, #0c0f14 100%);
+    padding: clamp(22px, 3vw, 40px) clamp(24px, 4vw, 56px) 92px;
+    overflow-y: auto;
+  }
+  .ballot-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 18px;
+  }
+  .ballot-title {
+    font-family: var(--serif);
+    font-size: clamp(32px, 3.8vw, 52px);
+    font-weight: 600;
+    line-height: 1;
+  }
+  .ballot-sub {
+    font-size: 14px;
+    color: var(--muted);
+    margin-top: 6px;
+  }
+  .ballot-actions {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .btn-outline {
+    cursor: pointer;
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.2);
+    color: var(--ink);
+    padding: 10px 16px;
+    border-radius: 999px;
+    font-size: 12.5px;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    transition: all 0.2s ease;
+  }
+  .btn-outline:hover { background: rgba(255,255,255,0.14); }
+  .btn-gold {
+    cursor: pointer;
+    background: var(--accent);
+    border: none;
+    color: #13110d;
+    padding: 10px 18px;
+    border-radius: 999px;
+    font-size: 12.5px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+  .ballot-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(215px, 1fr));
+    gap: 14px;
+  }
+  .b-card {
+    position: relative;
+    border-radius: 14px;
+    overflow: hidden;
+    aspect-ratio: 16 / 10;
+    border: 1px solid rgba(255,255,255,0.14);
+    cursor: pointer;
+    transition: transform 0.2s ease, border-color 0.2s ease;
+  }
+  .b-card:hover { transform: translateY(-2px); border-color: rgba(255,255,255,0.4); }
+  .b-card.voted { border: 2px solid var(--accent); box-shadow: 0 0 0 3px rgba(231,184,106,0.2); }
+  .b-card img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .b-card-scrim {
+    position: absolute; inset: 0;
+    background: linear-gradient(180deg, rgba(0,0,0,0.1) 25%, rgba(0,0,0,0.84) 100%);
+    padding: 10px 12px;
+    display: flex; flex-direction: column; justify-content: space-between;
+  }
+  .b-card-top { display: flex; justify-content: space-between; align-items: center; }
+  .b-tag {
+    font-size: 10px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase;
+    background: rgba(0,0,0,0.5); padding: 3px 8px; border-radius: 999px; color: #ffe3ad;
+  }
+  .b-heart {
+    font-size: 15px; line-height: 1;
+    width: 28px; height: 28px; border-radius: 50%;
+    border: 1px solid rgba(255,255,255,0.3);
+    background: rgba(0,0,0,0.45);
+    color: #fff; cursor: pointer;
+    display: inline-flex; align-items: center; justify-content: center;
+  }
+  .b-card.voted .b-heart { background: var(--accent); color: #13110d; border-color: var(--accent); }
+  .b-name { font-family: var(--serif); font-size: 22px; font-weight: 600; line-height: 1.05; }
+  .b-sub { font-size: 11px; color: rgba(255,255,255,0.82); margin-top: 2px; }
+
+  /* Persistent Bottom Controls */
+  .controls {
+    position: fixed;
+    left: 0; right: 0; bottom: 0;
+    z-index: 40;
+    padding: 14px clamp(18px, 3vw, 36px) 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    background: linear-gradient(180deg, transparent 0%, rgba(8,10,14,0.78) 65%, rgba(8,10,14,0.92) 100%);
+    pointer-events: none;
+  }
+  .controls > * { pointer-events: auto; }
+  .progress-wrap {
+    position: fixed; left: 0; right: 0; bottom: 0; height: 3px;
+    background: rgba(255,255,255,0.14); z-index: 50;
+  }
+  .progress-bar {
+    height: 100%; width: 0%;
+    background: linear-gradient(90deg, var(--accent), #f8dfa9);
+    transition: width 0.35s ease;
+  }
+  .nav-group { display: flex; align-items: center; gap: 8px; }
+  .ctrl-btn {
+    cursor: pointer;
+    height: 36px;
+    padding: 0 13px;
+    border-radius: 999px;
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255,255,255,0.2);
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 12px;
+    font-weight: 500;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    transition: all 0.2s ease;
+  }
+  .ctrl-btn:hover { background: rgba(255,255,255,0.22); }
+  .ctrl-icon { width: 36px; padding: 0; justify-content: center; font-size: 15px; }
+  .slide-counter {
+    font-size: 12px;
+    letter-spacing: 0.12em;
+    color: rgba(247,244,238,0.82);
+    min-width: 68px;
+    text-align: center;
+  }
+
+  /* Toast */
+  .toast {
+    position: fixed; top: 24px; left: 50%; transform: translateX(-50%) translateY(-16px);
+    z-index: 100;
+    background: var(--accent); color: #13110d;
+    padding: 10px 20px; border-radius: 999px;
+    font-size: 13px; font-weight: 600;
+    opacity: 0; pointer-events: none;
+    transition: all 0.25s ease;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.45);
+  }
+  .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+  /* Interactive Map Slide */
+  .map-slide {
+    background:
+      radial-gradient(ellipse at 55% 42%, #132233 0%, #0d1622 52%, #070b11 100%);
+    padding: clamp(20px, 2.8vw, 38px) clamp(22px, 3.6vw, 48px) 84px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .map-top {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .map-title {
+    font-family: var(--serif);
+    font-size: clamp(30px, 3.4vw, 48px);
+    font-weight: 600;
+    line-height: 1;
+    margin-top: 4px;
+  }
+  .map-legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+  }
+  .legend-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    font-size: 11.5px;
+    font-weight: 500;
+    color: rgba(247,244,238,0.88);
+    background: rgba(11,13,18,0.58);
+    border: 1px solid rgba(255,255,255,0.14);
+    padding: 6px 12px;
+    border-radius: 999px;
+  }
+  .legend-dot {
+    width: 9px; height: 9px; border-radius: 50%;
+    display: inline-block;
+  }
+  .map-stage {
+    position: relative;
+    flex: 1;
+    min-height: 0;
+    border-radius: 20px;
+    overflow: hidden;
+    border: 1px solid rgba(255,255,255,0.14);
+    background: linear-gradient(180deg, rgba(16,32,48,0.55) 0%, rgba(9,16,26,0.88) 100%);
+    box-shadow: 0 24px 60px rgba(0,0,0,0.48), inset 0 1px 0 rgba(255,255,255,0.08);
+  }
+  .map-svg {
+    width: 100%;
+    height: 100%;
+    display: block;
+  }
+  .map-pin { cursor: pointer; transition: transform 0.2s ease; }
+  .map-pin circle.dot { transition: r 0.18s ease, stroke-width 0.18s ease; }
+  .map-pin:hover circle.dot, .map-pin.is-active circle.dot { r: 8.5; stroke-width: 3; }
+  .map-pin.is-voted circle.ring { opacity: 0.95 !important; }
+  .map-pin text {
+    font-family: var(--sans);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    fill: #f7f4ee;
+    paint-order: stroke;
+    stroke: rgba(7,11,17,0.92);
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+    transition: fill 0.18s ease;
+  }
+  .map-pin:hover text, .map-pin.is-active text { fill: #ffe3ad; }
+  .map-preview {
+    position: absolute;
+    left: 18px;
+    bottom: 18px;
+    width: min(320px, calc(100% - 36px));
+    background: rgba(11,14,20,0.84);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    border: 1px solid rgba(255,255,255,0.18);
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 18px 44px rgba(0,0,0,0.55);
+    display: flex;
+    flex-direction: column;
+    z-index: 5;
+  }
+  .map-preview img {
+    width: 100%;
+    height: 126px;
+    object-fit: cover;
+    display: block;
+  }
+  .map-preview-body {
+    padding: 12px 14px 14px;
+  }
+  .map-preview-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 8px;
+  }
+  .map-preview-name {
+    font-family: var(--serif);
+    font-size: 26px;
+    font-weight: 600;
+    line-height: 1;
+  }
+  .map-preview-temp {
+    font-size: 11.5px;
+    font-weight: 600;
+    color: var(--accent);
+  }
+  .map-preview-meta {
+    font-size: 12px;
+    color: rgba(247,244,238,0.82);
+    margin: 5px 0 10px;
+    line-height: 1.38;
+  }
+  .map-preview-btn {
+    cursor: pointer;
+    width: 100%;
+    background: var(--accent);
+    color: #13110d;
+    border: none;
+    border-radius: 999px;
+    padding: 8px 14px;
+    font-size: 11.5px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+  }
+  .map-hint {
+    position: absolute;
+    right: 16px;
+    top: 14px;
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: rgba(247,244,238,0.68);
+    background: rgba(11,13,18,0.52);
+    border: 1px solid rgba(255,255,255,0.12);
+    padding: 5px 11px;
+    border-radius: 999px;
+    pointer-events: none;
+  }
+
+  /* Responsive */
+  @media (max-width: 860px) {
+    .detail-layout { grid-template-columns: 1fr; }
+    .photo-caption-pill { justify-self: start; }
+    .ballot-grid { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
+    .ctrl-label { display: none; }
+  }
+
+  /* Print PDF mode */
+  @media print {
+    @page { size: landscape; margin: 0; }
+    html, body, .deck { overflow: visible; height: auto; }
+    .slide {
+      position: relative !important;
+      opacity: 1 !important;
+      visibility: visible !important;
+      width: 100vw; height: 100vh;
+      page-break-after: always;
+    }
+    .controls, .progress-wrap, .toast { display: none !important; }
+  }
+</style>
+</head>
+<body>
+
+<div class="deck" id="deck"></div>
+
+<div class="controls">
+  <div class="nav-group">
+    <button class="ctrl-btn" onclick="goTo(0)" title="Cover (Home)">⌂ <span class="ctrl-label">Cover</span></button>
+    <button class="ctrl-btn" onclick="goTo(2)" title="Map of All Locations (M)">⌖ <span class="ctrl-label">Map</span></button>
+    <button class="ctrl-btn" onclick="goTo(slides.length - 1)" title="Overview & Vote (G)">▦ <span class="ctrl-label">All 16 &amp; Vote</span></button>
+    <button class="ctrl-btn" onclick="toggleFullscreen()" title="Fullscreen (F)">⛶ <span class="ctrl-label">Fullscreen</span></button>
+  </div>
+  <div class="nav-group">
+    <button class="ctrl-btn ctrl-icon" onclick="prev()" title="Previous (←)">‹</button>
+    <span class="slide-counter" id="counter">1 / 36</span>
+    <button class="ctrl-btn ctrl-icon" onclick="next()" title="Next (→)">›</button>
+  </div>
+</div>
+<div class="progress-wrap"><div class="progress-bar" id="progress"></div></div>
+<div class="toast" id="toast"></div>
+
+<script>
+const DESTINATIONS = [
+  {
+    id: 'italy',
+    num: '01 / 16',
+    group: 'Original Shortlist · Classics & Culture',
+    name: 'Italy',
+    places: 'Rome · Naples · Pompeii',
+    heroImg: 'images/italy_1.jpg',
+    detailImg: 'images/italy_2.jpg',
+    detailCaption: 'Ancient Pompeii & Mount Vesuvius',
+    pitch: 'Skip the summer mobs and melt-your-face heat. Walk right into the Colosseum, devour $5 Neapolitan street pizza, and stand inside a Roman city frozen by a volcano.',
+    temp: '56–62°F',
+    cost: 'Low–Mod (Naples)',
+    flight: 'Icelandair Stopover or DEN→FCO',
+    kids: [
+      'Colosseum arena floor, Roman Forum & gladiators right in Rome.',
+      'Pompeii’s frozen streets & Mount Vesuvius volcano hike (~35 min from Naples).',
+      'Napoli Sotterranea: underground Roman tunnels & cisterns beneath pizza alleys.'
+    ],
+    bestFor: 'Classic Rome, raw affordable Naples culture, and unforgettable ancient ruins—all in one trip.',
+    watchout: 'Mid-March has occasional spring showers—pack light rain shells. Colosseum/Vatican tickets release 30–60 days out.'
+  },
+  {
+    id: 'portugal',
+    num: '02 / 16',
+    group: 'Original Shortlist · Sun & Culture',
+    name: 'Portugal',
+    places: 'Lisbon · Sintra · Cascais / Porto',
+    heroImg: 'images/portugal_1.jpg',
+    detailImg: 'images/portugal_2.jpg',
+    detailCaption: 'Pena Palace, Sintra',
+    pitch: 'Sunny tiled alleyways, clanging yellow trams, warm custard tarts, and fairytale hilltop castles ringed with secret underground tunnels—all for far less than Western Europe peers.',
+    temp: '60–65°F',
+    cost: 'Low–Moderate',
+    flight: 'Icelandair Free Stopover DEN→KEF→LIS',
+    kids: [
+      'Quinta da Regaleira’s spiral Initiation Well, grottoes & secret stone tunnels.',
+      'Riding historic Tram 28 through Alfama + the world-class Lisbon Oceanarium.',
+      'Cascais cliffs & beaches (or walled medieval town of Óbidos / Porto riverfront).'
+    ],
+    bestFor: 'Easiest logistics + warmest coastal spring vibe + pairs effortlessly with a 2-night Iceland stopover.',
+    watchout: 'Book Pena Palace interior timed slots early—leave 30 min from the lower park gate up to the castle door.'
+  },
+  {
+    id: 'spain',
+    num: '03 / 16',
+    group: 'Original Shortlist · Sun & Culture',
+    name: 'Spain',
+    places: 'Seville · Córdoba · Granada (Andalusia)',
+    heroImg: 'images/spain_1.jpg',
+    detailImg: 'images/spain_2.jpg',
+    detailCaption: 'The Alhambra, Granada',
+    pitch: 'The warmest sunshine on the entire board. Moorish palaces straight out of Arabian Nights, orange-blossom plazas, late-night tapas culture, and zero Semana Santa crowds.',
+    temp: '60–68°F',
+    cost: 'Low–Moderate',
+    flight: 'DEN→MAD + 2.5 hr AVE high-speed train',
+    kids: [
+      'Rowboating the canal at Seville’s sweeping Plaza de España.',
+      'Alhambra fortress & geometric water courtyards (Nasrid Palaces!).',
+      'Optional twist: Valencia’s giant Las Fallas bonfires peak March 15–19, 2027!'
+    ],
+    bestFor: 'Warmest outdoor weather & unbeatable family-friendly energy (a full week before Easter crowds).',
+    watchout: 'Alhambra official tickets open ~90 days ahead—March 2027 slots are live right now and sell out first!'
+  },
+  {
+    id: 'czech',
+    num: '04 / 16',
+    group: 'Original Shortlist · Unique Value',
+    name: 'Czech Republic',
+    places: 'Prague · Kutná Hora · Český Krumlov',
+    heroImg: 'images/czech_1.jpg',
+    detailImg: 'images/czech_2.jpg',
+    detailCaption: 'St. Barbara’s Cathedral, Kutná Hora',
+    pitch: 'A real-life storybook kingdom of Gothic spires, hidden alchemy cellars, castle lanes, and hearty comfort food—at prices that make Western Europe blush.',
+    temp: '45–50°F',
+    cost: 'Low–Moderate',
+    flight: 'Icelandair KEF→PRG resumes Mar 5!',
+    kids: [
+      'Kutná Hora’s Sedlec Ossuary (the Bone Church—an unforgettable jaw-dropper for kids and adults).',
+      'Prague Castle’s Golden Lane, Astronomical Clock & Petřín mirror maze.',
+      'Museum of Alchemy underground lab + cinnamon-sugar trdelník on every corner.'
+    ],
+    bestFor: 'Pairing with a 2-night Iceland stopover—Prague’s lower prices offset Iceland’s costs beautifully.',
+    watchout: 'Crisp late-winter temps (nights near freezing); plan cozy café stops and pack warm layers.'
+  },
+  {
+    id: 'slovenia',
+    num: '05 / 16',
+    group: 'Original Shortlist · Nature & Castles',
+    name: 'Slovenia',
+    places: 'Ljubljana · Lake Bled · Postojna',
+    heroImg: 'images/slovenia_1.jpg',
+    detailImg: 'images/slovenia_2.jpg',
+    detailCaption: 'Predjama Castle built into a cliff cave',
+    pitch: 'Safe, emerald-green, ridiculously clean, and tucked right next to Italy. Think alpine lakes, dragon bridges, underground cave trains, and a castle literally wedged into a cliff.',
+    temp: '48–54°F',
+    cost: 'Low–Moderate',
+    flight: 'DEN→VCE (Venice, ~2.5 hr drive) or MUC',
+    kids: [
+      'Postojna Cave mini-train roaring deep through giant limestone caverns.',
+      'Predjama Castle—a real medieval fortress built inside a towering cave mouth.',
+      'Car-free Ljubljana, Dragon Bridge & cliffside Bled Castle cream cake.'
+    ],
+    bestFor: 'Easy pairing: add 1–2 nights in Venice at the end for a taste of Italy too!',
+    watchout: 'Mid-March is shoulder/in-between season; Vintgar Gorge sometimes stays closed for winter maintenance.'
+  },
+  {
+    id: 'bosnia',
+    num: '06 / 16',
+    group: 'Original Shortlist · Deep Culture',
+    name: 'Bosnia & Herzegovina',
+    places: 'Sarajevo · Mostar · Blagaj',
+    heroImg: 'images/bosnia_1.jpg',
+    detailImg: 'images/bosnia_2.jpg',
+    detailCaption: 'Baščaršija Ottoman Bazaar, Sarajevo',
+    pitch: 'Where East literally meets West on a single street corner. Unbelievably warm hospitality, Ottoman bazaars, emerald river canyons, and a dollar that stretches twice as far.',
+    temp: '45–55°F',
+    cost: 'Very Low',
+    flight: 'Turkish Airlines nonstop DEN→IST → SJJ',
+    kids: [
+      'Cable car up Mt. Trebević to walk the abandoned 1984 Olympic bobsled track!',
+      'Tunnel of Hope museum—vivid modern history everyone will remember.',
+      'Scenic canyon train to Mostar, Stari Most bridge & endless ćevapi flatbread.'
+    ],
+    bestFor: 'Your #1 pick for raw, unforgettable, low-cost culture—easy to add 2 nights in Istanbul on the way.',
+    watchout: 'Mountain terrain feels crisp in March. Pack waterproof jackets and sturdy walking shoes.'
+  },
+  {
+    id: 'turkey',
+    num: '07 / 16',
+    group: 'New Idea · Nonstop from DEN',
+    name: 'Turkey',
+    places: 'Istanbul · Cappadocia',
+    heroImg: 'images/turkey_1.jpg',
+    detailImg: 'images/turkey_2.jpg',
+    detailCaption: 'Bosphorus Ferries & Historic Skyline, Istanbul',
+    pitch: 'One nonstop flight from Denver lands you between two continents—ferries across the Bosphorus, glowing spice bazaars, cave hotels, and sunrise balloons over volcanic chimneys.',
+    temp: '50–56°F',
+    cost: 'Very Low',
+    flight: 'Turkish Airlines nonstop DEN→IST',
+    kids: [
+      'Sleeping inside a real rock-carved cave hotel in Cappadocia.',
+      'Derinkuyu: an ancient 8-level-deep underground city built to hide 20,000 people.',
+      'Grand Bazaar treasure hunting, Bosphorus ferries & Turkish ice cream tricks.'
+    ],
+    bestFor: 'Biggest visual “are we on another planet?” wow factor with the easiest nonstop flight out of DEN.',
+    watchout: 'Ramadan ends ~Mar 8–9, 2027 (Eid ~Mar 9–10), so Spring Break hits right after with normal hours.'
+  },
+  {
+    id: 'romania',
+    num: '08 / 16',
+    group: 'New Idea · Pure Kid Magic',
+    name: 'Romania',
+    places: 'Transylvania · Brașov · Salina Turda',
+    heroImg: 'images/romania_1.jpg',
+    detailImg: 'images/romania_2.jpg',
+    detailCaption: 'Salina Turda Underground Salt Mine',
+    pitch: 'Misty Carpathian peaks, Dracula’s cliffside fortress, rainbow medieval towns—and a literal subterranean amusement park with a Ferris wheel inside an ancient salt mine.',
+    temp: '45–52°F',
+    cost: 'Very Low',
+    flight: '1-stop DEN → OTP / CLJ (Europe hub)',
+    kids: [
+      'Salina Turda: underground Ferris wheel, mini-golf & rowboats 400 ft down!',
+      'Exploring Bran Castle (Dracula legend!) & fortified medieval Sighișoara.',
+      'Mountain cable cars & spotting bear/wolf wildlife sanctuary options.'
+    ],
+    bestFor: 'Maximum “coolest trip of my entire childhood” factor per dollar spent.',
+    watchout: 'Salina Turda is open year-round (constant 52–54°F inside)—bring jackets and rent a car for flexibility.'
+  },
+  {
+    id: 'morocco',
+    num: '09 / 16',
+    group: 'New Idea · Europe-Adjacent Wildcard',
+    name: 'Morocco',
+    places: 'Marrakesh · Atlas Mountains · Essaouira',
+    heroImg: 'images/morocco_1.jpg',
+    detailImg: 'images/morocco_2.jpg',
+    detailCaption: 'Atlantic Ramparts & Harbor, Essaouira',
+    pitch: 'Lantern-lit riads, labyrinth spice souks, acrobats and storytellers at dusk, snow-dusted Atlas peaks, and warm Atlantic waves—right across the strait from Spain.',
+    temp: '68–74°F',
+    cost: 'Very Low',
+    flight: '1–2 stop DEN → RAK / CMN (via Europe)',
+    kids: [
+      'Jemaa el-Fnaa night square: music, acrobats, orange juice stalls & lights.',
+      'Camel ride & Atlas mountain villages—or fort walls & beaches in Essaouira.',
+      'Sleeping in a colorful courtyard riad with mint tea on the rooftop terrace.'
+    ],
+    bestFor: 'Warmest destination on all 16 slides + biggest sensory culture leap at rock-bottom ground prices.',
+    watchout: 'Eid al-Fitr wraps ~Mar 9–10, 2027 (right before you land!). Book vetted family guides in the medina.'
+  },
+  {
+    id: 'georgia',
+    num: '10 / 16',
+    group: 'New Idea · Deep-Cut Culture Bomb',
+    name: 'Georgia',
+    places: 'Tbilisi · Uplistsikhe · Caucasus',
+    heroImg: 'images/georgia_1.jpg',
+    detailImg: 'images/georgia_2.jpg',
+    detailCaption: 'Uplistsikhe Rock-Hewn Cave City',
+    pitch: 'Where Europe blurs into the Silk Road. Carved wooden balconies hanging over cliffs, steaming brick-domed sulfur baths, ancient cave cities, and mountain-sized hospitality.',
+    temp: '50–58°F',
+    cost: 'Rock-Bottom',
+    flight: 'Turkish Airlines DEN→IST → TBS',
+    kids: [
+      'Scrambling through Uplistsikhe—an entire 3,000-year-old cave city carved in rock.',
+      'Aerial cable car to Narikala Fortress & giant cheese-boat bread (khachapuri!).',
+      'Steaming natural sulfur baths & colorful puppet clock tower in Old Tbilisi.'
+    ],
+    bestFor: 'Adventurous families who love telling friends, “You went WHERE?” while spending half the budget.',
+    watchout: 'High Caucasus passes may still hold deep snow in March—focus on Tbilisi, Mtskheta & Uplistsikhe.'
+  },
+  {
+    id: 'albania',
+    num: '11 / 16',
+    group: 'New Idea · Europe’s Wild Secret',
+    name: 'Albania',
+    places: 'Berat · Gjirokastër · Tirana',
+    heroImg: 'images/albania_1.jpg',
+    detailImg: 'images/albania_2.jpg',
+    detailCaption: 'Slate-Roofed Stone City, Gjirokastër',
+    pitch: 'Zero cruise crowds, jaw-dropping Ottoman hill towns crowned by stone fortresses, Cold War bunker museums, and Mediterranean spring weather at some of Europe’s lowest prices.',
+    temp: '55–62°F',
+    cost: 'Rock-Bottom',
+    flight: '1-stop DEN → TIA (via Europe hub)',
+    kids: [
+      'Bunk’Art in Tirana: a massive real Cold War underground bunker turned museum.',
+      'Exploring cliffside castle neighborhoods in Berat & Gjirokastër.',
+      'Mountain-meets-coast drives & outrageously friendly, kid-adoring locals.'
+    ],
+    bestFor: 'Unfiltered, authentic culture before the rest of the world catches on.',
+    watchout: 'Best explored with a rental car; roads outside main highways can be winding—go slow and enjoy!'
+  },
+  {
+    id: 'malta',
+    num: '12 / 16',
+    group: 'New Idea · Easy-Mode Mediterranean',
+    name: 'Malta',
+    places: 'Valletta · Mdina · Blue Grotto · Gozo',
+    heroImg: 'images/malta_1.jpg',
+    detailImg: 'images/malta_2.jpg',
+    detailCaption: 'Blue Grotto Sea Arch',
+    pitch: 'A honey-gold fortress island floating in electric blue water—built by medieval Knights, ringed with glowing sea caves, and packed with prehistoric temples older than Stonehenge.',
+    temp: '60–65°F',
+    cost: 'Low–Moderate',
+    flight: '1-stop DEN → MLA (via FRA/MUC/LHR)',
+    kids: [
+      'Tiny boats gliding straight into the glowing turquoise Blue Grotto cavern.',
+      'Knight armor, cannon salutes at Valletta’s Saluting Battery & walled Mdina.',
+      'Zero language barrier—English is an official language everywhere!'
+    ],
+    bestFor: 'Sunny island adventure that feels exotic yet effortlessly easy for parents & kids.',
+    watchout: 'March water is crisp for swimming, so focus on boats, fortresses, sea cliffs & sunny village squares.'
+  },
+  {
+    id: 'hungary',
+    num: '13 / 16',
+    group: 'New Idea · Thermal Palaces & Caves',
+    name: 'Hungary',
+    places: 'Budapest · Danube Bend',
+    heroImg: 'images/hungary_1.jpg',
+    detailImg: 'images/hungary_2.jpg',
+    detailCaption: 'Széchenyi Outdoor Thermal Baths',
+    pitch: 'Steaming palace-sized outdoor hot springs in crisp spring air, secret labyrinth caves under Buda Castle, golden Danube cruises at night, and unbeatable Central European value.',
+    temp: '48–55°F',
+    cost: 'Low',
+    flight: '1-stop DEN → BUD (via FRA/MUC/LHR)',
+    kids: [
+      'Floating in steaming turquoise geothermal pools outside at Széchenyi Bath!',
+      'Flippermúzeum: 140+ playable vintage pinball machines in a cellar.',
+      'Buda Castle Labyrinth caves, funicular & glowing night cruise on the Danube.'
+    ],
+    bestFor: 'Grand imperial city vibes with built-in kid fun (easy to combine with Prague or Vienna by train).',
+    watchout: 'Check minimum age policies for specific historic bath wings—Széchenyi is generally best for older kids/teens.'
+  },
+  {
+    id: 'poland',
+    num: '14 / 16',
+    group: 'New Idea · Underground Cathedral',
+    name: 'Poland',
+    places: 'Kraków · Wieliczka Salt Mine',
+    heroImg: 'images/poland_1.jpg',
+    detailImg: 'images/poland_2.jpg',
+    detailCaption: 'Chapel of St. Kinga, Wieliczka Salt Mine',
+    pitch: 'Europe’s grandest medieval market square, a fire-breathing dragon under Wawel Castle, crystal-chandelier chapels carved entirely from rock salt, and deeply moving history.',
+    temp: '45–52°F',
+    cost: 'Very Low',
+    flight: '1-stop DEN → KRK (via FRA/MUC/LHR)',
+    kids: [
+      'Wieliczka Salt Mine: lickable salt walls, underground lakes & giant carved halls!',
+      'The real fire-breathing Wawel Dragon statue + riverside castle grounds.',
+      'Cozy pierogi & hot chocolate stops + thoughtful WWII history.',
+    ],
+    bestFor: 'Incredible underground spectacle + deep cultural pride at very affordable family prices.',
+    watchout: 'Cool spring air—bring warm jackets. Book Wieliczka English-language tour slots in advance.'
+  },
+  {
+    id: 'montenegro',
+    num: '15 / 16',
+    group: 'New Idea · Adriatic Fjord Drama',
+    name: 'Montenegro',
+    places: 'Bay of Kotor · Perast · Budva',
+    heroImg: 'images/montenegro_1.jpg',
+    detailImg: 'images/montenegro_2.jpg',
+    detailCaption: 'Our Lady of the Rocks Island, Perast',
+    pitch: 'A dramatic fjord carved between towering limestone cliffs—dotted with walled medieval villages, storybook church islands, and hundreds of friendly cats lounging in sunlit lanes.',
+    temp: '52–58°F',
+    cost: 'Low',
+    flight: 'DEN → DBV (Dubrovnik, ~2 hr drive) or TGD',
+    kids: [
+      'Climbing the ancient stone fortress walls high above Kotor’s terracotta roofs.',
+      'Boat ride across glassy emerald water to Our Lady of the Rocks island.',
+      'Kotor’s famous town cats + optional bonus afternoon in Dubrovnik, Croatia!'
+    ],
+    bestFor: 'Breathtaking coastal mountain drama without peak-summer Adriatic crowds or prices.',
+    watchout: 'Compact region—great at a relaxed pace or easily paired with southern Bosnia (Mostar!).'
+  },
+  {
+    id: 'greece',
+    num: '16 / 16',
+    group: 'New Idea · Mythology Without Crowds',
+    name: 'Greece',
+    places: 'Athens · Nafplio · Epidaurus',
+    heroImg: 'images/greece_1.jpg',
+    detailImg: 'images/greece_2.jpg',
+    detailCaption: 'Nafplio Waterfront & Bourtzi Island Fortress',
+    pitch: 'Walk the Acropolis in crisp 60°F sunshine with zero July mobs, shout inside an ancient amphitheater, and finish by the sea in a pastel Venetian harbor town.',
+    temp: '58–63°F',
+    cost: 'Low–Moderate',
+    flight: '1-stop DEN → ATH (via FRA/MUC/LHR/IST)',
+    kids: [
+      'Acropolis & Parthenon + mythology stories coming alive for the whole family.',
+      'Epidaurus ancient theater—drop a coin in the center and hear it from the top row!',
+      '999-step cliffside Palamidi fortress & harbor gelato in pastel Nafplio.'
+    ],
+    bestFor: 'Classic family bucket-list history paired with sunny seaside town energy.',
+    watchout: 'Skip ferries to distant islands in March (quieter/windier); the mainland Peloponnese loop shines!'
+  }
+];
+
+const slides = [];
+
+// Slide 0: Cover
+slides.push({
+  type: 'cover',
+  render: () => `
+    <img class="slide-bg" src="images/cover.jpg" alt="European coastline at golden hour" />
+    <div class="scrim-cover"></div>
+    <div class="slide-inner">
+      <div class="top-meta">
+        <span class="eyebrow"><span class="eyebrow-dot"></span>Family Pitch Deck · Spring Break 2027</span>
+        <span class="badge-num">March 13 – 21, 2027</span>
+      </div>
+      <div class="cover-center">
+        <div class="cover-kicker">16 Destinations · Zero Wrong Answers</div>
+        <h1 class="cover-title">Where Should<br/>We Go?</h1>
+        <p class="cover-sub">A visual flare-before-focus tour of 16 European &amp; nearby destinations — from Mediterranean sun to underground salt amusement parks.</p>
+        <button class="cover-cta" onclick="next()">Start the Tour →</button>
+        <div class="cover-stats">
+          <span class="pill"><strong>7</strong> days on the ground</span>
+          <span class="pill"><strong>1 week</strong> before Easter crowds</span>
+          <span class="pill"><strong>DEN</strong> departure</span>
+          <span class="pill">Tap <strong>♥</strong> to vote as you go</span>
+        </div>
+      </div>
+      <div class="top-meta" style="justify-content:center;opacity:0.78;font-size:12px;letter-spacing:0.12em;text-transform:uppercase;">
+        Use ← → arrows · M for Map · G for Overview · F for Fullscreen
+      </div>
+    </div>
+  `
+});
+
+// Slide 1: Icelandair Free Stopover Wildcard Feature
+slides.push({
+  type: 'iceland',
+  render: () => `
+    <img class="slide-bg" src="images/iceland.jpg" alt="Iceland aurora borealis over waterfall and geothermal pool" />
+    <div class="scrim-hero"></div>
+    <div class="slide-inner">
+      <div class="top-meta">
+        <span class="eyebrow"><span class="eyebrow-dot"></span>Bonus Wildcard · Free Airfare Add-On</span>
+        <span class="badge-num">Icelandair Stopover</span>
+      </div>
+      <div class="hero-content">
+        <div class="hero-places">Two countries on one ticket — same base airfare from DEN</div>
+        <h2 class="hero-title" style="font-size:clamp(44px,6.8vw,96px);">Add 2 Nights<br/>in Iceland</h2>
+        <p class="hero-pitch">Chase March northern lights, walk between tectonic plates, hit Gullfoss waterfall, and soak in a local Reykjavík pool with waterslides—then fly onward at no extra base airfare.</p>
+        <div class="iceland-routes">
+          <span class="iceland-chip">✓ Lisbon (LIS) — year-round</span>
+          <span class="iceland-chip">✓ Rome (FCO) — year-round</span>
+          <span class="iceland-chip">✓ Prague (PRG) — resumes Mar 5!</span>
+          <span class="iceland-chip">✓ Munich (MUC) — near Slovenia</span>
+        </div>
+        <p style="margin-top:14px;font-size:13px;color:rgba(247,244,238,0.82);max-width:600px;">Note: Lodging, car &amp; food in Iceland add up for a family—capping at 2 nights with a kitchen apartment &amp; Bónus grocery keeps the budget smart.</p>
+      </div>
+    </div>
+  `
+});
+
+// Slide 2: Interactive Map of All 16 Destinations + Iceland Stopover
+const MAP_W = 1100;
+const MAP_H = 560;
+const MAP_LON_MIN = -26, MAP_LON_MAX = 49;
+const MAP_LAT_MIN = 29, MAP_LAT_MAX = 67.5;
+const COS_MID = Math.cos(49 * Math.PI / 180);
+
+function proj([lon, lat]) {
+  const xNorm = (lon - MAP_LON_MIN) / (MAP_LON_MAX - MAP_LON_MIN);
+  const yNorm = (MAP_LAT_MAX - lat) / (MAP_LAT_MAX - MAP_LAT_MIN);
+  // Subtle aspect balancing so Europe feels natural & lush
+  const x = xNorm * MAP_W;
+  const y = yNorm * MAP_H;
+  return [Math.round(x * 10) / 10, Math.round(y * 10) / 10];
+}
+
+function polyPath(coords) {
+  return 'M' + coords.map(c => proj(c).join(',')).join('L') + 'Z';
+}
+
+function arcPath(a, b, lift = -45) {
+  const [x1, y1] = proj(a);
+  const [x2, y2] = proj(b);
+  const mx = (x1 + x2) / 2;
+  const my = (y1 + y2) / 2 + lift;
+  return `M${x1},${y1} Q${mx},${my} ${x2},${y2}`;
+}
+
+// Simplified accurate-coordinate landmass silhouettes [lon, lat]
+const LAND_POLYGONS = [
+  // Iceland
+  [[-24.2,64.2],[-22.5,63.9],[-18.0,63.5],[-14.5,64.3],[-13.8,65.5],[-16.0,66.4],[-20.5,66.1],[-23.8,65.6]],
+  // UK & Ireland
+  [[-5.8,50.1],[-3.0,50.4],[1.7,51.2],[1.4,52.8],[-0.1,54.1],[-2.2,55.9],[-2.0,57.5],[-5.0,58.6],[-5.8,56.8],[-4.6,54.5],[-5.2,52.0]],
+  [[-10.2,51.9],[-8.0,52.0],[-6.2,52.8],[-6.0,54.5],[-7.5,55.2],[-9.8,54.2]],
+  // Mainland Europe + Iberia + Italy + Balkans + Eastern Europe
+  [[-9.4,37.0],[-9.5,39.2],[-8.9,41.9],[-9.3,43.2],[-6.0,43.5],[-1.8,43.4],[-2.5,46.0],[-4.8,48.3],[-1.5,48.7],[1.6,50.9],[4.3,52.0],[6.2,53.5],[8.6,53.9],[9.4,55.0],[8.3,57.1],[10.6,57.7],[10.9,55.6],[12.5,54.4],[14.2,53.9],[18.6,54.6],[21.0,55.7],[24.0,56.9],[24.5,59.4],[28.2,60.0],[31.0,60.5],[40.0,64.5],[49.0,66.0],[49.0,47.0],[46.0,46.5],[40.0,43.5],[37.2,44.8],[33.5,44.6],[30.5,46.2],[28.8,45.2],[27.6,42.7],[29.0,41.2],[26.3,40.4],[25.0,40.9],[22.9,40.6],[23.8,38.0],[22.5,36.7],[21.2,37.2],[20.0,39.4],[19.4,41.3],[18.5,42.4],[16.4,43.5],[14.5,45.0],[13.7,45.6],[12.3,45.4],[13.5,43.6],[16.0,41.8],[18.4,40.2],[17.0,39.5],[15.7,38.0],[14.2,40.8],[12.4,41.8],[10.3,43.6],[8.9,44.4],[6.5,43.3],[3.2,42.4],[0.9,40.8],[-0.4,39.4],[-1.5,37.2],[-5.4,36.0],[-7.5,37.1]],
+  // Sicily
+  [[12.5,37.9],[15.6,38.2],[15.2,36.7],[12.6,37.4]],
+  // Sardinia & Corsica
+  [[8.4,39.1],[9.7,39.2],[9.7,41.2],[8.4,40.9]],
+  [[8.6,41.4],[9.5,41.6],[9.4,42.9],[8.6,42.4]],
+  // Scandinavia
+  [[5.2,59.0],[8.0,58.2],[10.8,59.0],[12.8,56.0],[15.5,56.1],[18.0,59.3],[21.0,63.2],[24.5,65.8],[21.0,62.0],[22.8,60.0],[27.0,60.5],[29.5,64.5],[28.0,67.5],[15.0,67.5],[11.5,64.5],[5.5,62.0]],
+  // Crete
+  [[23.5,35.2],[26.3,35.1],[26.1,35.5],[23.6,35.6]],
+  // Malta
+  [[14.2,35.85],[14.55,35.85],[14.52,36.02],[14.22,36.02]],
+  // Turkey / Anatolia + Caucasus / Georgia
+  [[26.3,40.2],[29.0,41.2],[31.5,41.5],[36.2,41.6],[41.5,41.6],[40.0,43.4],[44.5,42.5],[49.0,42.5],[49.0,37.5],[44.5,38.0],[41.0,37.0],[36.2,36.2],[34.5,36.8],[30.5,36.8],[27.2,37.2],[26.5,38.8]],
+  // North Africa (Morocco -> Tunisia)
+  [[-10.5,29.5],[-10.0,31.5],[-9.4,33.5],[-6.8,34.0],[-5.8,35.8],[-2.2,35.1],[3.0,36.8],[8.5,37.0],[10.8,36.8],[11.2,33.5],[15.0,32.5],[22.0,32.5],[22.0,29.0],[-10.5,29.0]],
+  // Cyprus
+  [[32.3,34.7],[34.5,35.6],[33.9,34.9]]
+];
+
+// All 17 map pins [lon, lat], label offset [dx, dy], anchor, tier ('orig' | 'new' | 'ice')
+const MAP_PINS = [
+  { id: 'iceland',    name: 'Iceland',        lon: -21.9, lat: 64.1, dx:  12, dy:   4, anchor: 'start', tier: 'ice',  slide: 1, img: 'images/iceland.jpg', temp: '35–42°F', meta: 'Free 2-night airfare stopover · DEN→KEF hub' },
+  { id: 'portugal',   name: 'Portugal',       lon:  -9.1, lat: 38.7, dx: -12, dy:   4, anchor: 'end',   tier: 'orig' },
+  { id: 'spain',      name: 'Spain',          lon:  -5.9, lat: 37.4, dx:   0, dy:  18, anchor: 'middle',tier: 'orig' },
+  { id: 'morocco',    name: 'Morocco',        lon:  -8.0, lat: 31.6, dx:  12, dy:   4, anchor: 'start', tier: 'new'  },
+  { id: 'italy',      name: 'Italy',          lon:  12.5, lat: 41.9, dx: -12, dy:   4, anchor: 'end',   tier: 'orig' },
+  { id: 'malta',      name: 'Malta',          lon:  14.5, lat: 35.9, dx:   0, dy:  18, anchor: 'middle',tier: 'new'  },
+  { id: 'slovenia',   name: 'Slovenia',       lon:  14.5, lat: 46.1, dx: -12, dy:  -8, anchor: 'end',   tier: 'orig' },
+  { id: 'czech',      name: 'Czech Rep.',     lon:  14.4, lat: 50.1, dx: -12, dy:  -4, anchor: 'end',   tier: 'orig' },
+  { id: 'poland',     name: 'Poland',         lon:  19.9, lat: 50.1, dx:  12, dy:  -4, anchor: 'start', tier: 'new'  },
+  { id: 'hungary',    name: 'Hungary',        lon:  19.0, lat: 47.5, dx:  12, dy:   2, anchor: 'start', tier: 'new'  },
+  { id: 'romania',    name: 'Romania',        lon:  25.6, lat: 45.6, dx:  12, dy:  -2, anchor: 'start', tier: 'new'  },
+  { id: 'bosnia',     name: 'Bosnia',         lon:  18.4, lat: 43.9, dx:  14, dy:  -4, anchor: 'start', tier: 'orig' },
+  { id: 'montenegro', name: 'Montenegro',     lon:  18.8, lat: 42.4, dx:  14, dy:   8, anchor: 'start', tier: 'new'  },
+  { id: 'albania',    name: 'Albania',        lon:  20.0, lat: 40.7, dx:  14, dy:  12, anchor: 'start', tier: 'new'  },
+  { id: 'greece',     name: 'Greece',         lon:  23.7, lat: 37.9, dx:   0, dy:  19, anchor: 'middle',tier: 'new'  },
+  { id: 'turkey',     name: 'Turkey',         lon:  29.0, lat: 41.0, dx:  10, dy: -10, anchor: 'start', tier: 'new'  },
+  { id: 'georgia',    name: 'Georgia',        lon:  44.8, lat: 41.7, dx: -10, dy: -12, anchor: 'end',   tier: 'new'  }
+];
+
+const TIER_COLOR = { orig: '#e7b86a', new: '#f29b7e', ice: '#6fe0c6' };
+
+function buildMapSVG() {
+  // Graticule grid
+  let grid = '';
+  for (let lon = -20; lon <= 45; lon += 10) {
+    const [x1, y1] = proj([lon, MAP_LAT_MIN]);
+    const [x2, y2] = proj([lon, MAP_LAT_MAX]);
+    grid += `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="rgba(255,255,255,0.045)" stroke-width="1"/>`;
+  }
+  for (let lat = 35; lat <= 65; lat += 10) {
+    const [x1, y1] = proj([MAP_LON_MIN, lat]);
+    const [x2, y2] = proj([MAP_LON_MAX, lat]);
+    grid += `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="rgba(255,255,255,0.045)" stroke-width="1"/>`;
+  }
+
+  // Land polygons
+  const land = LAND_POLYGONS.map(poly =>
+    `<path d="${polyPath(poly)}" fill="#1b2635" stroke="rgba(231,184,106,0.28)" stroke-width="1.1" stroke-linejoin="round"/>`
+  ).join('');
+
+  // Icelandair Stopover arcs from KEF (-21.9, 64.1)
+  const kef = [-21.9, 64.1];
+  const arcs = [
+    { to: [-9.1, 38.7], lift: -24 },  // Lisbon
+    { to: [12.5, 41.9], lift: -56 },  // Rome
+    { to: [14.4, 50.1], lift: -42 },  // Prague
+    { to: [11.6, 48.1], lift: -36 }   // Munich gateway
+  ].map(a =>
+    `<path d="${arcPath(kef, a.to, a.lift)}" fill="none" stroke="rgba(111,224,198,0.52)" stroke-width="1.6" stroke-dasharray="5 5"/>`
+  ).join('') +
+  // Turkish Airlines connections from IST (29.0, 41.0)
+  `<path d="${arcPath([29.0, 41.0], [18.4, 43.9], -24)}" fill="none" stroke="rgba(242,155,126,0.45)" stroke-width="1.4" stroke-dasharray="4 4"/>` +
+  `<path d="${arcPath([29.0, 41.0], [44.8, 41.7], -24)}" fill="none" stroke="rgba(242,155,126,0.45)" stroke-width="1.4" stroke-dasharray="4 4"/>`;
+
+  // Pins + leader lines + non-overlapping labels
+  const pins = MAP_PINS.map(p => {
+    const [x, y] = proj([p.lon, p.lat]);
+    const color = TIER_COLOR[p.tier];
+    const lx = x + p.dx;
+    const ly = y + p.dy;
+    const lineLen = Math.hypot(p.dx, p.dy);
+    const leader = lineLen > 12
+      ? `<line x1="${x}" y1="${y}" x2="${lx - (p.anchor === 'end' ? -3 : p.anchor === 'start' ? 3 : 0)}" y2="${ly - 3}" stroke="${color}" stroke-opacity="0.55" stroke-width="1"/>`
+      : '';
+    return `
+      <g class="map-pin ${p.id === 'italy' ? 'is-active' : ''}" data-pin="${p.id}" onmouseenter="selectMapPin('${p.id}')" onclick="jumpFromMap('${p.id}')">
+        ${leader}
+        <circle class="ring" cx="${x}" cy="${y}" r="11" fill="${color}" fill-opacity="0.16" stroke="${color}" stroke-width="1.4" opacity="0.45"/>
+        <circle class="dot" cx="${x}" cy="${y}" r="5.2" fill="${color}" stroke="#080c12" stroke-width="2"/>
+        <text x="${lx}" y="${ly}" text-anchor="${p.anchor}">${p.name}</text>
+      </g>
+    `;
+  }).join('');
+
+  return `
+    <svg class="map-svg" viewBox="0 0 ${MAP_W} ${MAP_H}" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Map of all 16 European and adjacent destinations plus Iceland stopover">
+      ${grid}
+      ${land}
+      ${arcs}
+      ${pins}
+    </svg>
+  `;
+}
+
+slides.push({
+  type: 'map',
+  render: () => `
+    <div class="slide-inner map-slide">
+      <div class="map-top">
+        <div>
+          <span class="eyebrow"><span class="eyebrow-dot"></span>Geographic Overview · All 16 Options + Stopover</span>
+          <h2 class="map-title">Every Destination on the Map</h2>
+        </div>
+        <div class="map-legend">
+          <span class="legend-item"><span class="legend-dot" style="background:#e7b86a"></span>Original 6</span>
+          <span class="legend-item"><span class="legend-dot" style="background:#f29b7e"></span>New 10 Ideas</span>
+          <span class="legend-item"><span class="legend-dot" style="background:#6fe0c6"></span>Icelandair Stopover</span>
+        </div>
+      </div>
+      <div class="map-stage">
+        <div class="map-hint">Hover pin to preview · Click to jump</div>
+        ${buildMapSVG()}
+        <div class="map-preview" id="mapPreview">
+          <img id="mpImg" src="images/italy_1.jpg" alt="Italy" />
+          <div class="map-preview-body">
+            <div class="map-preview-head">
+              <span class="map-preview-name" id="mpName">Italy</span>
+              <span class="map-preview-temp" id="mpTemp">56–62°F</span>
+            </div>
+            <div class="map-preview-meta" id="mpMeta">Rome · Naples · Pompeii — Low–Mod (Naples)</div>
+            <button class="map-preview-btn" id="mpBtn" onclick="jumpFromMap('italy')">Open Italy Slides →</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  `
+});
+
+// 16 destinations x 2 slides each = 32 slides
+DESTINATIONS.forEach((d) => {
+  slides.push({
+    type: 'hero',
+    destId: d.id,
+    render: () => `
+      <img class="slide-bg" src="${d.heroImg}" alt="${d.name}" loading="lazy" />
+      <div class="scrim-hero"></div>
+      <div class="slide-inner">
+        <div class="top-meta">
+          <span class="eyebrow"><span class="eyebrow-dot"></span>${d.group}</span>
+          <div class="top-actions">
+            <button class="vote-btn ${isVoted(d.id) ? 'voted' : ''}" data-vote="${d.id}" onclick="toggleVote('${d.id}')">
+              <span>${isVoted(d.id) ? '♥' : '♡'}</span> <span>${isVoted(d.id) ? 'Shortlisted' : 'Love This'}</span>
+            </button>
+            <span class="badge-num">${d.num}</span>
+          </div>
+        </div>
+        <div class="hero-content">
+          <div class="hero-places">${d.places}</div>
+          <h2 class="hero-title">${d.name}</h2>
+          <p class="hero-pitch">${d.pitch}</p>
+          <div class="pills">
+            <span class="pill"><strong>Mid-March:</strong> ${d.temp}</span>
+            <span class="pill"><strong>Ground Cost:</strong> ${d.cost}</span>
+            <span class="pill"><strong>DEN Route:</strong> ${d.flight}</span>
+          </div>
+        </div>
+      </div>
+    `
+  });
+
+  slides.push({
+    type: 'detail',
+    destId: d.id,
+    render: () => `
+      <img class="slide-bg" src="${d.detailImg}" alt="${d.detailCaption}" loading="lazy" />
+      <div class="scrim-detail"></div>
+      <div class="slide-inner">
+        <div class="top-meta">
+          <span class="eyebrow"><span class="eyebrow-dot"></span>${d.name} · Why It Hits for Us</span>
+          <div class="top-actions">
+            <button class="vote-btn ${isVoted(d.id) ? 'voted' : ''}" data-vote="${d.id}" onclick="toggleVote('${d.id}')">
+              <span>${isVoted(d.id) ? '♥' : '♡'}</span> <span>${isVoted(d.id) ? 'Shortlisted' : 'Love This'}</span>
+            </button>
+            <span class="badge-num">${d.num}</span>
+          </div>
+        </div>
+        <div class="detail-layout">
+          <div class="glass-card">
+            <h3 class="detail-heading">${d.name}</h3>
+            <div class="detail-label">Standout Family Highlights</div>
+            <ul class="detail-list">
+              ${d.kids.map(k => `<li>${k}</li>`).join('')}
+            </ul>
+            <div class="detail-label">The Pitch</div>
+            <p style="font-size:14.5px;line-height:1.45;color:rgba(247,244,238,0.92);">${d.bestFor}</p>
+            <div class="detail-foot"><strong>March 2027 Watchout:</strong> ${d.watchout}</div>
+          </div>
+          <div class="photo-caption-pill">Featured: ${d.detailCaption}</div>
+        </div>
+      </div>
+    `
+  });
+});
+
+// Final slide: Interactive Family Ballot & Overview
+slides.push({
+  type: 'ballot',
+  render: () => `
+    <div class="slide-inner ballot-slide" style="display:block;">
+      <div class="ballot-header">
+        <div>
+          <span class="eyebrow" style="margin-bottom:8px;"><span class="eyebrow-dot"></span>Time to Focus</span>
+          <h2 class="ballot-title">All 16 Options — Vote Your Favorites</h2>
+          <p class="ballot-sub">Click a card to jump to its slides, or tap <strong>♥</strong> to build your family shortlist (<span id="voteCount">${votes.size}</span> selected).</p>
+        </div>
+        <div class="ballot-actions">
+          <button class="btn-outline" onclick="clearVotes()">Clear Votes</button>
+          <button class="btn-gold" onclick="copyShortlist()">Copy Shortlist</button>
+        </div>
+      </div>
+      <div class="ballot-grid">
+        ${DESTINATIONS.map((d, idx) => `
+          <div class="b-card ${isVoted(d.id) ? 'voted' : ''}" data-card="${d.id}" onclick="goTo(${3 + idx * 2})">
+            <img src="${d.heroImg}" alt="${d.name}" loading="lazy" />
+            <div class="b-card-scrim">
+              <div class="b-card-top">
+                <span class="b-tag">${d.temp}</span>
+                <button class="b-heart" onclick="event.stopPropagation(); toggleVote('${d.id}')" title="Toggle favorite">${isVoted(d.id) ? '♥' : '♡'}</button>
+              </div>
+              <div>
+                <div class="b-name">${d.name}</div>
+                <div class="b-sub">${d.cost} · ${d.places.split('·')[0].trim()}</div>
+              </div>
+            </div>
+          </div>
+        `).join('')}
+      </div>
+    </div>
+  `
+});
+
+// State
+let current = 0;
+const votes = new Set(JSON.parse(localStorage.getItem('sb2027_votes') || '[]'));
+
+function isVoted(id) { return votes.has(id); }
+
+function saveVotes() {
+  localStorage.setItem('sb2027_votes', JSON.stringify([...votes]));
+}
+
+function toggleVote(id) {
+  if (votes.has(id)) votes.delete(id);
+  else votes.add(id);
+  saveVotes();
+  syncVoteUI();
+  const dest = DESTINATIONS.find(d => d.id === id);
+  showToast(votes.has(id) ? `Added ${dest.name} to shortlist ♥` : `Removed ${dest.name}`);
+}
+
+function clearVotes() {
+  votes.clear();
+  saveVotes();
+  syncVoteUI();
+  showToast('Shortlist cleared');
+}
+
+function copyShortlist() {
+  const picked = DESTINATIONS.filter(d => votes.has(d.id)).map(d => d.name);
+  const text = picked.length
+    ? `Spring Break 2027 Family Shortlist: ${picked.join(', ')}`
+    : 'No destinations shortlisted yet — tap ♥ on your favorites!';
+  if (navigator.clipboard) navigator.clipboard.writeText(text).catch(() => {});
+  showToast(picked.length ? `Copied: ${picked.join(', ')}` : 'Tap ♥ on a few favorites first!');
+}
+
+function syncVoteUI() {
+  document.querySelectorAll('[data-vote]').forEach(btn => {
+    const id = btn.dataset.vote;
+    const on = isVoted(id);
+    btn.classList.toggle('voted', on);
+    btn.innerHTML = `<span>${on ? '♥' : '♡'}</span> <span>${on ? 'Shortlisted' : 'Love This'}</span>`;
+  });
+  document.querySelectorAll('[data-card]').forEach(card => {
+    const id = card.dataset.card;
+    const on = isVoted(id);
+    card.classList.toggle('voted', on);
+    const heart = card.querySelector('.b-heart');
+    if (heart) heart.textContent = on ? '♥' : '♡';
+  });
+  document.querySelectorAll('[data-pin]').forEach(pin => {
+    const id = pin.dataset.pin;
+    pin.classList.toggle('is-voted', isVoted(id));
+  });
+  const count = document.getElementById('voteCount');
+  if (count) count.textContent = votes.size;
+}
+
+function selectMapPin(id) {
+  document.querySelectorAll('[data-pin]').forEach(p => {
+    p.classList.toggle('is-active', p.dataset.pin === id);
+  });
+  const img = document.getElementById('mpImg');
+  const name = document.getElementById('mpName');
+  const temp = document.getElementById('mpTemp');
+  const meta = document.getElementById('mpMeta');
+  const btn = document.getElementById('mpBtn');
+  if (id === 'iceland') {
+    const ice = MAP_PINS.find(p => p.id === 'iceland');
+    img.src = ice.img; img.alt = 'Iceland';
+    name.textContent = 'Iceland';
+    temp.textContent = ice.temp;
+    meta.textContent = ice.meta;
+    btn.textContent = 'Open Iceland Stopover →';
+    btn.onclick = () => goTo(1);
+    return;
+  }
+  const d = DESTINATIONS.find(x => x.id === id);
+  if (!d) return;
+  img.src = d.heroImg; img.alt = d.name;
+  name.textContent = d.name;
+  temp.textContent = d.temp;
+  meta.textContent = `${d.places} — ${d.cost}`;
+  btn.textContent = `Open ${d.name} Slides →`;
+  btn.onclick = () => jumpFromMap(d.id);
+}
+
+function jumpFromMap(id) {
+  if (id === 'iceland') return goTo(1);
+  const idx = DESTINATIONS.findIndex(d => d.id === id);
+  if (idx >= 0) goTo(3 + idx * 2);
+}
+
+let toastTimer;
+function showToast(msg) {
+  const t = document.getElementById('toast');
+  t.textContent = msg;
+  t.classList.add('show');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => t.classList.remove('show'), 2200);
+}
+
+// Render all slides once
+const deck = document.getElementById('deck');
+slides.forEach((s, i) => {
+  const el = document.createElement('section');
+  el.className = 'slide' + (i === 0 ? ' active' : '');
+  el.innerHTML = s.render();
+  deck.appendChild(el);
+});
+
+const slideEls = Array.from(document.querySelectorAll('.slide'));
+const counter = document.getElementById('counter');
+const progress = document.getElementById('progress');
+
+function goTo(i) {
+  current = (i + slides.length) % slides.length;
+  slideEls.forEach((el, idx) => el.classList.toggle('active', idx === current));
+  counter.textContent = `${current + 1} / ${slides.length}`;
+  progress.style.width = `${((current + 1) / slides.length) * 100}%`;
+}
+function next() { goTo(current + 1); }
+function prev() { goTo(current - 1); }
+
+function toggleFullscreen() {
+  if (!document.fullscreenElement) document.documentElement.requestFullscreen?.();
+  else document.exitFullscreen?.();
+}
+
+// Keyboard nav
+window.addEventListener('keydown', (e) => {
+  if (e.key === 'ArrowRight' || e.key === ' ' || e.key === 'PageDown') { e.preventDefault(); next(); }
+  else if (e.key === 'ArrowLeft' || e.key === 'PageUp') { e.preventDefault(); prev(); }
+  else if (e.key.toLowerCase() === 'm') { goTo(2); }
+  else if (e.key.toLowerCase() === 'g') { goTo(slides.length - 1); }
+  else if (e.key.toLowerCase() === 'f') { toggleFullscreen(); }
+  else if (e.key === 'Home') { goTo(0); }
+});
+
+// Touch swipe
+let touchX = 0;
+window.addEventListener('touchstart', e => { touchX = e.changedTouches[0].screenX; }, { passive: true });
+window.addEventListener('touchend', e => {
+  const dx = e.changedTouches[0].screenX - touchX;
+  if (Math.abs(dx) > 55) dx < 0 ? next() : prev();
+}, { passive: true });
+
+goTo(0);
+</script>
+</body>
+</html>
