@@ -706,12 +706,12 @@
   <div class="nav-group">
     <button class="ctrl-btn" onclick="goTo(0)" title="Cover (Home)">⌂ <span class="ctrl-label">Cover</span></button>
     <button class="ctrl-btn" onclick="goTo(2)" title="Map of All Locations (M)">⌖ <span class="ctrl-label">Map</span></button>
-    <button class="ctrl-btn" onclick="goTo(slides.length - 1)" title="Overview & Vote (G)">▦ <span class="ctrl-label">All 16 &amp; Vote</span></button>
+    <button class="ctrl-btn" onclick="goTo(slides.length - 1)" title="Overview & Vote (G)">▦ <span class="ctrl-label">All 14 &amp; Vote</span></button>
     <button class="ctrl-btn" onclick="toggleFullscreen()" title="Fullscreen (F)">⛶ <span class="ctrl-label">Fullscreen</span></button>
   </div>
   <div class="nav-group">
     <button class="ctrl-btn ctrl-icon" onclick="prev()" title="Previous (←)">‹</button>
-    <span class="slide-counter" id="counter">1 / 36</span>
+    <span class="slide-counter" id="counter">1 / 32</span>
     <button class="ctrl-btn ctrl-icon" onclick="next()" title="Next (→)">›</button>
   </div>
 </div>
@@ -722,7 +722,7 @@
 const DESTINATIONS = [
   {
     id: 'italy',
-    num: '01 / 16',
+    num: '01 / 14',
     group: 'Original Shortlist · Classics & Culture',
     name: 'Italy',
     places: 'Rome · Naples · Pompeii',
@@ -743,7 +743,7 @@ const DESTINATIONS = [
   },
   {
     id: 'portugal',
-    num: '02 / 16',
+    num: '02 / 14',
     group: 'Original Shortlist · Sun & Culture',
     name: 'Portugal',
     places: 'Lisbon · Sintra · Cascais / Porto',
@@ -764,7 +764,7 @@ const DESTINATIONS = [
   },
   {
     id: 'spain',
-    num: '03 / 16',
+    num: '03 / 14',
     group: 'Original Shortlist · Sun & Culture',
     name: 'Spain',
     places: 'Seville · Córdoba · Granada (Andalusia)',
@@ -785,7 +785,7 @@ const DESTINATIONS = [
   },
   {
     id: 'czech',
-    num: '04 / 16',
+    num: '04 / 14',
     group: 'Original Shortlist · Unique Value',
     name: 'Czech Republic',
     places: 'Prague · Kutná Hora · Český Krumlov',
@@ -806,7 +806,7 @@ const DESTINATIONS = [
   },
   {
     id: 'slovenia',
-    num: '05 / 16',
+    num: '05 / 14',
     group: 'Original Shortlist · Nature & Castles',
     name: 'Slovenia',
     places: 'Ljubljana · Lake Bled · Postojna',
@@ -827,7 +827,7 @@ const DESTINATIONS = [
   },
   {
     id: 'bosnia',
-    num: '06 / 16',
+    num: '06 / 14',
     group: 'Original Shortlist · Deep Culture',
     name: 'Bosnia & Herzegovina',
     places: 'Sarajevo · Mostar · Blagaj',
@@ -837,39 +837,18 @@ const DESTINATIONS = [
     pitch: 'Where East literally meets West on a single street corner. Unbelievably warm hospitality, Ottoman bazaars, emerald river canyons, and a dollar that stretches twice as far.',
     temp: '45–55°F',
     cost: 'Very Low',
-    flight: 'Turkish Airlines nonstop DEN→IST → SJJ',
+    flight: '1-stop DEN → SJJ (via FRA / VIE)',
     kids: [
       'Cable car up Mt. Trebević to walk the abandoned 1984 Olympic bobsled track!',
       'Tunnel of Hope museum—vivid modern history everyone will remember.',
       'Scenic canyon train to Mostar, Stari Most bridge & endless ćevapi flatbread.'
     ],
-    bestFor: 'Your #1 pick for raw, unforgettable, low-cost culture—easy to add 2 nights in Istanbul on the way.',
+    bestFor: 'Top pick for raw, unforgettable, low-cost culture—easy to pair with Croatia or Montenegro.',
     watchout: 'Mountain terrain feels crisp in March. Pack waterproof jackets and sturdy walking shoes.'
   },
   {
-    id: 'turkey',
-    num: '07 / 16',
-    group: 'New Idea · Nonstop from DEN',
-    name: 'Turkey',
-    places: 'Istanbul · Cappadocia',
-    heroImg: 'images/turkey_1.jpg',
-    detailImg: 'images/turkey_2.jpg',
-    detailCaption: 'Bosphorus Ferries & Historic Skyline, Istanbul',
-    pitch: 'One nonstop flight from Denver lands you between two continents—ferries across the Bosphorus, glowing spice bazaars, cave hotels, and sunrise balloons over volcanic chimneys.',
-    temp: '50–56°F',
-    cost: 'Very Low',
-    flight: 'Turkish Airlines nonstop DEN→IST',
-    kids: [
-      'Sleeping inside a real rock-carved cave hotel in Cappadocia.',
-      'Derinkuyu: an ancient 8-level-deep underground city built to hide 20,000 people.',
-      'Grand Bazaar treasure hunting, Bosphorus ferries & Turkish ice cream tricks.'
-    ],
-    bestFor: 'Biggest visual “are we on another planet?” wow factor with the easiest nonstop flight out of DEN.',
-    watchout: 'Ramadan ends ~Mar 8–9, 2027 (Eid ~Mar 9–10), so Spring Break hits right after with normal hours.'
-  },
-  {
     id: 'romania',
-    num: '08 / 16',
+    num: '07 / 14',
     group: 'New Idea · Pure Kid Magic',
     name: 'Romania',
     places: 'Transylvania · Brașov · Salina Turda',
@@ -890,7 +869,7 @@ const DESTINATIONS = [
   },
   {
     id: 'morocco',
-    num: '09 / 16',
+    num: '08 / 14',
     group: 'New Idea · Europe-Adjacent Wildcard',
     name: 'Morocco',
     places: 'Marrakesh · Atlas Mountains · Essaouira',
@@ -906,33 +885,12 @@ const DESTINATIONS = [
       'Camel ride & Atlas mountain villages—or fort walls & beaches in Essaouira.',
       'Sleeping in a colorful courtyard riad with mint tea on the rooftop terrace.'
     ],
-    bestFor: 'Warmest destination on all 16 slides + biggest sensory culture leap at rock-bottom ground prices.',
+    bestFor: 'Warmest destination on all 14 slides + biggest sensory culture leap at rock-bottom ground prices.',
     watchout: 'Eid al-Fitr wraps ~Mar 9–10, 2027 (right before you land!). Book vetted family guides in the medina.'
   },
   {
-    id: 'georgia',
-    num: '10 / 16',
-    group: 'New Idea · Deep-Cut Culture Bomb',
-    name: 'Georgia',
-    places: 'Tbilisi · Uplistsikhe · Caucasus',
-    heroImg: 'images/georgia_1.jpg',
-    detailImg: 'images/georgia_2.jpg',
-    detailCaption: 'Uplistsikhe Rock-Hewn Cave City',
-    pitch: 'Where Europe blurs into the Silk Road. Carved wooden balconies hanging over cliffs, steaming brick-domed sulfur baths, ancient cave cities, and mountain-sized hospitality.',
-    temp: '50–58°F',
-    cost: 'Rock-Bottom',
-    flight: 'Turkish Airlines DEN→IST → TBS',
-    kids: [
-      'Scrambling through Uplistsikhe—an entire 3,000-year-old cave city carved in rock.',
-      'Aerial cable car to Narikala Fortress & giant cheese-boat bread (khachapuri!).',
-      'Steaming natural sulfur baths & colorful puppet clock tower in Old Tbilisi.'
-    ],
-    bestFor: 'Adventurous families who love telling friends, “You went WHERE?” while spending half the budget.',
-    watchout: 'High Caucasus passes may still hold deep snow in March—focus on Tbilisi, Mtskheta & Uplistsikhe.'
-  },
-  {
     id: 'albania',
-    num: '11 / 16',
+    num: '09 / 14',
     group: 'New Idea · Europe’s Wild Secret',
     name: 'Albania',
     places: 'Berat · Gjirokastër · Tirana',
@@ -953,7 +911,7 @@ const DESTINATIONS = [
   },
   {
     id: 'malta',
-    num: '12 / 16',
+    num: '10 / 14',
     group: 'New Idea · Easy-Mode Mediterranean',
     name: 'Malta',
     places: 'Valletta · Mdina · Blue Grotto · Gozo',
@@ -974,7 +932,7 @@ const DESTINATIONS = [
   },
   {
     id: 'hungary',
-    num: '13 / 16',
+    num: '11 / 14',
     group: 'New Idea · Thermal Palaces & Caves',
     name: 'Hungary',
     places: 'Budapest · Danube Bend',
@@ -995,7 +953,7 @@ const DESTINATIONS = [
   },
   {
     id: 'poland',
-    num: '14 / 16',
+    num: '12 / 14',
     group: 'New Idea · Underground Cathedral',
     name: 'Poland',
     places: 'Kraków · Wieliczka Salt Mine',
@@ -1016,7 +974,7 @@ const DESTINATIONS = [
   },
   {
     id: 'montenegro',
-    num: '15 / 16',
+    num: '13 / 14',
     group: 'New Idea · Adriatic Fjord Drama',
     name: 'Montenegro',
     places: 'Bay of Kotor · Perast · Budva',
@@ -1037,7 +995,7 @@ const DESTINATIONS = [
   },
   {
     id: 'greece',
-    num: '16 / 16',
+    num: '14 / 14',
     group: 'New Idea · Mythology Without Crowds',
     name: 'Greece',
     places: 'Athens · Nafplio · Epidaurus',
@@ -1047,7 +1005,7 @@ const DESTINATIONS = [
     pitch: 'Walk the Acropolis in crisp 60°F sunshine with zero July mobs, shout inside an ancient amphitheater, and finish by the sea in a pastel Venetian harbor town.',
     temp: '58–63°F',
     cost: 'Low–Moderate',
-    flight: '1-stop DEN → ATH (via FRA/MUC/LHR/IST)',
+    flight: '1-stop DEN → ATH (via FRA/MUC/LHR)',
     kids: [
       'Acropolis & Parthenon + mythology stories coming alive for the whole family.',
       'Epidaurus ancient theater—drop a coin in the center and hear it from the top row!',
@@ -1072,9 +1030,9 @@ slides.push({
         <span class="badge-num">March 13 – 21, 2027</span>
       </div>
       <div class="cover-center">
-        <div class="cover-kicker">16 Destinations · Zero Wrong Answers</div>
+        <div class="cover-kicker">14 Destinations · Zero Wrong Answers</div>
         <h1 class="cover-title">Where Should<br/>We Go?</h1>
-        <p class="cover-sub">A visual flare-before-focus tour of 16 European &amp; nearby destinations — from Mediterranean sun to underground salt amusement parks.</p>
+        <p class="cover-sub">A visual flare-before-focus tour of 14 European &amp; nearby destinations — from Mediterranean sun to underground salt amusement parks.</p>
         <button class="cover-cta" onclick="next()">Start the Tour →</button>
         <div class="cover-stats">
           <span class="pill"><strong>7</strong> days on the ground</span>
@@ -1117,7 +1075,7 @@ slides.push({
   `
 });
 
-// Slide 2: Interactive Map of All 16 Destinations + Iceland Stopover
+// Slide 2: Interactive Map of All 14 Destinations + Iceland Stopover
 const MAP_W = 1100;
 const MAP_H = 560;
 const MAP_LON_MIN = -26, MAP_LON_MAX = 49;
@@ -1189,9 +1147,7 @@ const MAP_PINS = [
   { id: 'bosnia',     name: 'Bosnia',         lon:  18.4, lat: 43.9, dx:  14, dy:  -4, anchor: 'start', tier: 'orig' },
   { id: 'montenegro', name: 'Montenegro',     lon:  18.8, lat: 42.4, dx:  14, dy:   8, anchor: 'start', tier: 'new'  },
   { id: 'albania',    name: 'Albania',        lon:  20.0, lat: 40.7, dx:  14, dy:  12, anchor: 'start', tier: 'new'  },
-  { id: 'greece',     name: 'Greece',         lon:  23.7, lat: 37.9, dx:   0, dy:  19, anchor: 'middle',tier: 'new'  },
-  { id: 'turkey',     name: 'Turkey',         lon:  29.0, lat: 41.0, dx:  10, dy: -10, anchor: 'start', tier: 'new'  },
-  { id: 'georgia',    name: 'Georgia',        lon:  44.8, lat: 41.7, dx: -10, dy: -12, anchor: 'end',   tier: 'new'  }
+  { id: 'greece',     name: 'Greece',         lon:  23.7, lat: 37.9, dx:   0, dy:  19, anchor: 'middle',tier: 'new'  }
 ];
 
 const TIER_COLOR = { orig: '#e7b86a', new: '#f29b7e', ice: '#6fe0c6' };
@@ -1224,10 +1180,7 @@ function buildMapSVG() {
     { to: [11.6, 48.1], lift: -36 }   // Munich gateway
   ].map(a =>
     `<path d="${arcPath(kef, a.to, a.lift)}" fill="none" stroke="rgba(111,224,198,0.52)" stroke-width="1.6" stroke-dasharray="5 5"/>`
-  ).join('') +
-  // Turkish Airlines connections from IST (29.0, 41.0)
-  `<path d="${arcPath([29.0, 41.0], [18.4, 43.9], -24)}" fill="none" stroke="rgba(242,155,126,0.45)" stroke-width="1.4" stroke-dasharray="4 4"/>` +
-  `<path d="${arcPath([29.0, 41.0], [44.8, 41.7], -24)}" fill="none" stroke="rgba(242,155,126,0.45)" stroke-width="1.4" stroke-dasharray="4 4"/>`;
+  ).join('');
 
   // Pins + leader lines + non-overlapping labels
   const pins = MAP_PINS.map(p => {
@@ -1250,7 +1203,7 @@ function buildMapSVG() {
   }).join('');
 
   return `
-    <svg class="map-svg" viewBox="0 0 ${MAP_W} ${MAP_H}" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Map of all 16 European and adjacent destinations plus Iceland stopover">
+    <svg class="map-svg" viewBox="0 0 ${MAP_W} ${MAP_H}" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Map of all 14 European and adjacent destinations plus Iceland stopover">
       ${grid}
       ${land}
       ${arcs}
@@ -1265,12 +1218,12 @@ slides.push({
     <div class="slide-inner map-slide">
       <div class="map-top">
         <div>
-          <span class="eyebrow"><span class="eyebrow-dot"></span>Geographic Overview · All 16 Options + Stopover</span>
+          <span class="eyebrow"><span class="eyebrow-dot"></span>Geographic Overview · All 14 Options + Stopover</span>
           <h2 class="map-title">Every Destination on the Map</h2>
         </div>
         <div class="map-legend">
           <span class="legend-item"><span class="legend-dot" style="background:#e7b86a"></span>Original 6</span>
-          <span class="legend-item"><span class="legend-dot" style="background:#f29b7e"></span>New 10 Ideas</span>
+          <span class="legend-item"><span class="legend-dot" style="background:#f29b7e"></span>New 8 Ideas</span>
           <span class="legend-item"><span class="legend-dot" style="background:#6fe0c6"></span>Icelandair Stopover</span>
         </div>
       </div>
@@ -1293,7 +1246,7 @@ slides.push({
   `
 });
 
-// 16 destinations x 2 slides each = 32 slides
+// 14 destinations x 2 slides each = 28 slides
 DESTINATIONS.forEach((d) => {
   slides.push({
     type: 'hero',
@@ -1367,7 +1320,7 @@ slides.push({
       <div class="ballot-header">
         <div>
           <span class="eyebrow" style="margin-bottom:8px;"><span class="eyebrow-dot"></span>Time to Focus</span>
-          <h2 class="ballot-title">All 16 Options — Vote Your Favorites</h2>
+          <h2 class="ballot-title">All 14 Options — Vote Your Favorites</h2>
           <p class="ballot-sub">Click a card to jump to its slides, or tap <strong>♥</strong> to build your family shortlist (<span id="voteCount">${votes.size}</span> selected).</p>
         </div>
         <div class="ballot-actions">
