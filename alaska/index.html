@@ -69,7 +69,7 @@
 
       <div class="flex items-center gap-2">
         <button id="prevBtn" onclick="changeSlide(-1)" class="ak-btn-ghost px-3 py-1.5 rounded-lg text-xs font-semibold transition disabled:opacity-40">← Prev</button>
-        <span id="counter" class="text-xs font-mono tabular-nums ak-muted px-1.5">1 / 12</span>
+        <span id="counter" class="text-xs font-mono tabular-nums ak-muted px-1.5">1 / 13</span>
         <button id="nextBtn" onclick="changeSlide(1)" class="ak-btn-primary px-3 py-1.5 rounded-lg text-xs font-semibold transition disabled:opacity-40">Next →</button>
       </div>
     </header>
@@ -510,6 +510,23 @@
         </div>
       </section>
 
+      <!-- SLIDE 13: DECK AVAILABILITY MAP -->
+      <section class="slide ak-card flex-col justify-between rounded-2xl p-4 sm:p-6 shadow-sm min-h-[500px] gap-3">
+        <div class="flex flex-wrap items-end justify-between gap-2">
+          <div>
+            <div class="text-xs font-bold uppercase tracking-wider ak-eyebrow">Live Stateroom Blueprints · All 7 Sailings</div>
+            <h2 class="text-2xl sm:text-3xl font-bold tracking-tight">Deck Availability Map</h2>
+            <p class="text-xs sm:text-sm ak-muted">Switch sailings &amp; decks to inspect open rooms, connecting pairs (<code>⇅</code>), and across-the-hall matches.</p>
+          </div>
+          <a href="./deck-map.html" target="_blank" rel="noopener" class="no-print ak-btn-primary px-3.5 py-2 rounded-lg text-xs font-semibold transition whitespace-nowrap">
+            Open Full-Screen Map ↗
+          </a>
+        </div>
+        <div class="w-full rounded-xl overflow-hidden border" style="border-color: var(--ak-border); background: var(--ak-bg);">
+          <iframe src="./deck-map.html" title="Disney Magic &amp; Wonder Deck Availability Map" class="w-full h-[640px] border-0" loading="lazy"></iframe>
+        </div>
+      </section>
+
     </main>
 
     <!-- Slide Navigation Pills -->
@@ -526,6 +543,7 @@
       <button onclick="goToSlide(9)" class="pill px-2.5 py-1.5 rounded-lg text-xs font-medium whitespace-nowrap border transition">10. Juneau &amp; Skagway</button>
       <button onclick="goToSlide(10)" class="pill px-2.5 py-1.5 rounded-lg text-xs font-medium whitespace-nowrap border transition">11. Icy Strait &amp; Ketchikan</button>
       <button onclick="goToSlide(11)" class="pill px-2.5 py-1.5 rounded-lg text-xs font-medium whitespace-nowrap border transition">12. Booking Plan</button>
+      <button onclick="goToSlide(12)" class="pill px-2.5 py-1.5 rounded-lg text-xs font-medium whitespace-nowrap border transition">13. Deck Map</button>
     </nav>
   </div>
 
